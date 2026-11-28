@@ -4824,3 +4824,18 @@
 {"at": "2026-11-28T01:49:48.882371+00:00", "element": 646, "name": "Fofana", "field": "now_cost", "from": 54, "to": 53}
 {"at": "2026-11-28T01:49:48.882371+00:00", "element": 651, "name": "J.Angulo", "field": "now_cost", "from": 45, "to": 44}
 {"at": "2026-11-28T01:49:48.882371+00:00", "element": 668, "name": "Tutierov", "field": "now_cost", "from": 48, "to": 47}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 103, "name": "Dasilva", "field": "status", "from": "i", "to": "a"}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 103, "name": "Dasilva", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 103, "name": "Dasilva", "field": "news", "from": "Lack of match fitness - Expected back 5 Dec", "to": ""}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 108, "name": "Wilson", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 108, "name": "Wilson", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 108, "name": "Wilson", "field": "news", "from": "", "to": "Ankle injury - 75% chance of playing"}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 186, "name": "Mason-Clark", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 186, "name": "Mason-Clark", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 186, "name": "Mason-Clark", "field": "news", "from": "Knee injury - 75% chance of playing", "to": ""}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 330, "name": "Bogle", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 330, "name": "Bogle", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 330, "name": "Bogle", "field": "news", "from": "", "to": "Suspended until 5 Dec"}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 426, "name": "B.Fernandes", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 426, "name": "B.Fernandes", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-11-28T18:09:38.123419+00:00", "element": 426, "name": "B.Fernandes", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
