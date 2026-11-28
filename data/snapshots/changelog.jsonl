@@ -4839,3 +4839,12 @@
 {"at": "2026-11-28T18:09:38.123419+00:00", "element": 426, "name": "B.Fernandes", "field": "status", "from": "d", "to": "a"}
 {"at": "2026-11-28T18:09:38.123419+00:00", "element": 426, "name": "B.Fernandes", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
 {"at": "2026-11-28T18:09:38.123419+00:00", "element": 426, "name": "B.Fernandes", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 102, "name": "Yarmoliuk", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 102, "name": "Yarmoliuk", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 102, "name": "Yarmoliuk", "field": "news", "from": "", "to": "Knock - 75% chance of playing"}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 264, "name": "Bobb", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 264, "name": "Bobb", "field": "chance_of_playing_next_round", "from": null, "to": 25}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 264, "name": "Bobb", "field": "news", "from": "", "to": "Groin injury - 25% chance of playing"}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 418, "name": "Maguire", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 418, "name": "Maguire", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-11-28T23:53:56.285783+00:00", "element": 418, "name": "Maguire", "field": "news", "from": "", "to": "Suspended until 5 Dec"}
