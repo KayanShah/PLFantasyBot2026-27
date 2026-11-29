@@ -4848,3 +4848,10 @@
 {"at": "2026-11-28T23:53:56.285783+00:00", "element": 418, "name": "Maguire", "field": "status", "from": "a", "to": "s"}
 {"at": "2026-11-28T23:53:56.285783+00:00", "element": 418, "name": "Maguire", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
 {"at": "2026-11-28T23:53:56.285783+00:00", "element": 418, "name": "Maguire", "field": "news", "from": "", "to": "Suspended until 5 Dec"}
+{"at": "2026-11-29T06:37:51.585288+00:00", "element": 186, "name": "Mason-Clark", "field": "now_cost", "from": 53, "to": 52}
+{"at": "2026-11-29T06:37:51.585288+00:00", "element": 229, "name": "Tarkowski", "field": "now_cost", "from": 62, "to": 61}
+{"at": "2026-11-29T06:37:51.585288+00:00", "element": 327, "name": "Bijol", "field": "now_cost", "from": 50, "to": 49}
+{"at": "2026-11-29T06:37:51.585288+00:00", "element": 368, "name": "Szoboszlai", "field": "now_cost", "from": 67, "to": 68}
+{"at": "2026-11-29T06:37:51.585288+00:00", "element": 155, "name": "Enzo", "field": "now_cost", "from": 69, "to": 68}
+{"at": "2026-11-29T06:37:51.585288+00:00", "element": 412, "name": "Lammens", "field": "now_cost", "from": 48, "to": 47}
+{"at": "2026-11-29T06:37:51.585288+00:00", "element": 473, "name": "Aina", "field": "now_cost", "from": 42, "to": 41}
