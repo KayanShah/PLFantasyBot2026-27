@@ -4896,3 +4896,40 @@
 {"at": "2026-11-29T16:05:48.306024+00:00", "element": 612, "name": "Methalie", "field": "status", "from": "d", "to": "a"}
 {"at": "2026-11-29T16:05:48.306024+00:00", "element": 612, "name": "Methalie", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
 {"at": "2026-11-29T16:05:48.306024+00:00", "element": 612, "name": "Methalie", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 13, "name": "Rice", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 13, "name": "Rice", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 13, "name": "Rice", "field": "news", "from": "", "to": "Leg injury - 75% chance of playing"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 70, "name": "Kluivert", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 70, "name": "Kluivert", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 70, "name": "Kluivert", "field": "news", "from": "", "to": "Suspended until 5 Dec"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 119, "name": "Costinha", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 119, "name": "Costinha", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 119, "name": "Costinha", "field": "news", "from": "Suspended until 2 Dec", "to": ""}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 130, "name": "Wieffer", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 130, "name": "Wieffer", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 130, "name": "Wieffer", "field": "news", "from": "", "to": "Ankle injury - 75% chance of playing"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 137, "name": "Tzimas", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 137, "name": "Tzimas", "field": "chance_of_playing_next_round", "from": 0, "to": 25}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 137, "name": "Tzimas", "field": "news", "from": "Knee injury - Unknown return date", "to": "Lack of match fitness - 25% chance of playing"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 504, "name": "Vuskovic", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Ankle injury - 75% chance of playing"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 153, "name": "Disasi", "field": "status", "from": "a", "to": "n"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 153, "name": "Disasi", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 153, "name": "Disasi", "field": "news", "from": "", "to": "Ineligible to face parent club - Expected back 5 Dec"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 211, "name": "Yeremy", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 211, "name": "Yeremy", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 211, "name": "Yeremy", "field": "news", "from": "Suspended until 2 Dec", "to": ""}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 223, "name": "Mateta", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 223, "name": "Mateta", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 223, "name": "Mateta", "field": "news", "from": "Suspended until 2 Dec", "to": ""}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 264, "name": "Bobb", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 264, "name": "Bobb", "field": "chance_of_playing_next_round", "from": 25, "to": 0}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 264, "name": "Bobb", "field": "news", "from": "Groin injury - 25% chance of playing", "to": "Groin injury - Unknown return date"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 280, "name": "Coyle", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 280, "name": "Coyle", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 280, "name": "Coyle", "field": "news", "from": "", "to": "Thigh injury - 75% chance of playing"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 501, "name": "Danso", "field": "status", "from": "n", "to": "a"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 501, "name": "Danso", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 501, "name": "Danso", "field": "news", "from": "Ineligible to face parent club - Expected back 2 Dec", "to": ""}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "chance_of_playing_next_round", "from": null, "to": 25}
+{"at": "2026-11-29T22:48:35.275958+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "news", "from": "", "to": "Knee injury - 25% chance of playing"}
