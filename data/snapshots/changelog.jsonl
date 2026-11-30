@@ -4933,3 +4933,15 @@
 {"at": "2026-11-29T22:48:35.275958+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "status", "from": "a", "to": "d"}
 {"at": "2026-11-29T22:48:35.275958+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "chance_of_playing_next_round", "from": null, "to": 25}
 {"at": "2026-11-29T22:48:35.275958+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "news", "from": "", "to": "Knee injury - 25% chance of playing"}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 596, "name": "Ruggeri", "field": "now_cost", "from": 44, "to": 43}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 79, "name": "Evanilson", "field": "now_cost", "from": 66, "to": 67}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 212, "name": "Hughes", "field": "now_cost", "from": 43, "to": 42}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 649, "name": "Maitland-Niles", "field": "now_cost", "from": 45, "to": 44}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 580, "name": "Charles", "field": "now_cost", "from": 50, "to": 49}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 259, "name": "Diop", "field": "now_cost", "from": 39, "to": 38}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 377, "name": "Munoz", "field": "now_cost", "from": 65, "to": 64}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 399, "name": "Cherki", "field": "now_cost", "from": 78, "to": 77}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 427, "name": "Mbeumo", "field": "now_cost", "from": 78, "to": 77}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 439, "name": "\u0160e\u0161ko", "field": "now_cost", "from": 69, "to": 68}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 112, "name": "Van Hecke", "field": "now_cost", "from": 52, "to": 53}
+{"at": "2026-11-30T04:02:19.725710+00:00", "element": 551, "name": "N.Angulo", "field": "now_cost", "from": 50, "to": 49}
