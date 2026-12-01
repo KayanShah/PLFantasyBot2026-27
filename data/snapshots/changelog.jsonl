@@ -4945,3 +4945,25 @@
 {"at": "2026-11-30T04:02:19.725710+00:00", "element": 439, "name": "\u0160e\u0161ko", "field": "now_cost", "from": 69, "to": 68}
 {"at": "2026-11-30T04:02:19.725710+00:00", "element": 112, "name": "Van Hecke", "field": "now_cost", "from": 52, "to": 53}
 {"at": "2026-11-30T04:02:19.725710+00:00", "element": 551, "name": "N.Angulo", "field": "now_cost", "from": 50, "to": 49}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 8, "name": "Calafiori", "field": "now_cost", "from": 59, "to": 58}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 68, "name": "Tavernier", "field": "now_cost", "from": 68, "to": 69}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 138, "name": "Kostoulas", "field": "now_cost", "from": 57, "to": 56}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 40, "name": "Rogers", "field": "now_cost", "from": 83, "to": 82}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 152, "name": "Palestra", "field": "now_cost", "from": 53, "to": 52}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 577, "name": "Tomiyasu", "field": "news", "from": "Calf injury - Expected back 2 Dec", "to": "Calf injury - Expected back 5 Dec"}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 295, "name": "McBurnie", "field": "now_cost", "from": 55, "to": 56}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 302, "name": "Button", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 303, "name": "Kipr\u00e9", "field": "now_cost", "from": 39, "to": 38}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 362, "name": "Jacquet", "field": "now_cost", "from": 51, "to": 52}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 366, "name": "Wirtz", "field": "now_cost", "from": 76, "to": 77}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 379, "name": "Isak", "field": "now_cost", "from": 94, "to": 95}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 422, "name": "Mazraoui", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 422, "name": "Mazraoui", "field": "chance_of_playing_next_round", "from": 100, "to": 50}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 422, "name": "Mazraoui", "field": "news", "from": "", "to": "Illness - 50% chance of playing"}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 453, "name": "Barnes", "field": "now_cost", "from": 60, "to": 61}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 535, "name": "Alderete", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 535, "name": "Alderete", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 535, "name": "Alderete", "field": "news", "from": "", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "chance_of_playing_next_round", "from": 25, "to": 0}
+{"at": "2026-12-01T06:42:31.913565+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "news", "from": "Knee injury - 25% chance of playing", "to": "Knee injury - Expected back 13 Dec"}
