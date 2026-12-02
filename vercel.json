@@ -1,11 +1,9 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "$schema": "https://vercel.sh",
   "framework": null,
   "buildCommand": null,
   "installCommand": null,
   "outputDirectory": "website",
   "cleanUrls": true,
-  "git": {
-    "deploymentEnabled": false
-  }
+  "ignoreCommand": "[ \"$VERCEL_GIT_COMMIT_AUTHOR_LOGIN\" != \"KayanShah\" ]"
 }
