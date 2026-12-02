@@ -4,5 +4,8 @@
   "buildCommand": null,
   "installCommand": null,
   "outputDirectory": "website",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "git": {
+    "deploymentEnabled": false
+  }
 }
