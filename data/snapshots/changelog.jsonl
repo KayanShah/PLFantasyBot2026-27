@@ -5170,3 +5170,9 @@
 {"at": "2026-12-04T05:29:04.554069+00:00", "element": 552, "name": "Brobbey", "field": "status", "from": "i", "to": "d"}
 {"at": "2026-12-04T05:29:04.554069+00:00", "element": 552, "name": "Brobbey", "field": "chance_of_playing_next_round", "from": 0, "to": 50}
 {"at": "2026-12-04T05:29:04.554069+00:00", "element": 552, "name": "Brobbey", "field": "news", "from": "Muscular injury - Unknown return date", "to": "Muscular injury - 50% chance of playing"}
+{"at": "2026-12-04T14:03:39.631454+00:00", "element": 130, "name": "Wieffer", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-04T14:03:39.631454+00:00", "element": 130, "name": "Wieffer", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-04T14:03:39.631454+00:00", "element": 130, "name": "Wieffer", "field": "news", "from": "Ankle injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-04T14:03:39.631454+00:00", "element": 481, "name": "Anderson", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-04T14:03:39.631454+00:00", "element": 481, "name": "Anderson", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-04T14:03:39.631454+00:00", "element": 481, "name": "Anderson", "field": "news", "from": "Hip injury - 75% chance of playing", "to": ""}
