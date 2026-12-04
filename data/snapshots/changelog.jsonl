@@ -5176,3 +5176,35 @@
 {"at": "2026-12-04T14:03:39.631454+00:00", "element": 481, "name": "Anderson", "field": "status", "from": "d", "to": "a"}
 {"at": "2026-12-04T14:03:39.631454+00:00", "element": 481, "name": "Anderson", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
 {"at": "2026-12-04T14:03:39.631454+00:00", "element": 481, "name": "Anderson", "field": "news", "from": "Hip injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 19, "name": "Zubimendi", "field": "news", "from": "Hamstring injury - Unknown return date", "to": "Hamstring injury - Expected back 13 Dec"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 596, "name": "Ruggeri", "field": "news", "from": "Hamstring injury - Expected back 2 Jan", "to": "Hamstring injury - Expected back 13 Dec"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 121, "name": "Mitoma", "field": "news", "from": "Hamstring injury - Expected back 5 Dec", "to": "Hamstring injury - Unknown return date"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 158, "name": "Gittens", "field": "status", "from": "i", "to": "a"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 158, "name": "Gittens", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 158, "name": "Gittens", "field": "news", "from": "Ankle injury - Unknown return date", "to": ""}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 289, "name": "Crooks", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 289, "name": "Crooks", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 289, "name": "Crooks", "field": "news", "from": "", "to": "Head injury - 75% chance of playing"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 586, "name": "Mendy", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 586, "name": "Mendy", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 586, "name": "Mendy", "field": "news", "from": "", "to": "Head injury - 75% chance of playing"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 308, "name": "Furlong", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 308, "name": "Furlong", "field": "chance_of_playing_next_round", "from": null, "to": 50}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 308, "name": "Furlong", "field": "news", "from": "", "to": "Knee injury - 50% chance of playing"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 619, "name": "Palacios", "field": "status", "from": "a", "to": "i"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 619, "name": "Palacios", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 619, "name": "Palacios", "field": "news", "from": "", "to": "Hamstring injury - Unknown return date"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 422, "name": "Mazraoui", "field": "chance_of_playing_next_round", "from": 50, "to": 75}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 422, "name": "Mazraoui", "field": "news", "from": "Illness - 50% chance of playing", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 458, "name": "Joelinton", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 458, "name": "Joelinton", "field": "chance_of_playing_next_round", "from": 0, "to": 50}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 458, "name": "Joelinton", "field": "news", "from": "Unspecified injury - Unknown return date", "to": "Unspecified injury - 50% chance of playing"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 634, "name": "Fernandez-Pardo", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 634, "name": "Fernandez-Pardo", "field": "chance_of_playing_next_round", "from": 0, "to": 75}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 634, "name": "Fernandez-Pardo", "field": "news", "from": "Foot injury - Unknown return date", "to": "Foot injury - 75% chance of playing"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 471, "name": "Milenkovi\u0107", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 471, "name": "Milenkovi\u0107", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 471, "name": "Milenkovi\u0107", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 486, "name": "McAtee", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 486, "name": "McAtee", "field": "chance_of_playing_next_round", "from": 75, "to": 0}
+{"at": "2026-12-04T22:07:24.233588+00:00", "element": 486, "name": "McAtee", "field": "news", "from": "Hamstring injury - 75% chance of playing", "to": "Hamstring injury - Expected back 2 Jan"}
