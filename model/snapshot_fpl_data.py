@@ -53,6 +53,14 @@ STATE_PATH = OUT_DIR / "last_state.json"
 # down to just the once-daily anchor in daily/ (which is never pruned).
 HISTORY_RETENTION_DAYS = 7
 
+REQUEST_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+    ),
+    "Referer": "https://fantasy.premierleague.com/",
+}
+
 # The player fields worth logging a change for. Everything else in
 # bootstrap-static (form, ICT index, points, ...) changes constantly during
 # live play and is already captured properly, with real match context, by
@@ -72,7 +80,7 @@ FIXTURE_FIELDS = ["team_h_difficulty", "team_a_difficulty"]
 
 
 def fetch(path: str) -> dict:
-    response = requests.get(f"{API}/{path}", timeout=60)
+    response = requests.get(f"{API}/{path}", headers=REQUEST_HEADERS, timeout=60)
     response.raise_for_status()
     return response.json()
 

@@ -5,5 +5,5 @@
   "installCommand": null,
   "outputDirectory": "website",
   "cleanUrls": true,
-  "ignoreCommand": "[ \"$(echo \"$VERCEL_GIT_COMMIT_AUTHOR_LOGIN\" | tr '[:upper:]' '[:lower:]')\" != \"kayanshah\" ]"
+  "ignoreCommand": "case \"$VERCEL_GIT_COMMIT_MESSAGE\" in \"Data snapshot \"*) exit 0 ;; *) exit 1 ;; esac"
 }
