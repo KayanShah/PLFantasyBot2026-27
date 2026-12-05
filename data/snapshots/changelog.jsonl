@@ -5274,3 +5274,48 @@
 {"at": "2026-12-05T13:26:15.991874+00:00", "element": 533, "name": "Mukiele", "field": "chance_of_playing_this_round", "from": 100, "to": 75}
 {"at": "2026-12-05T13:26:15.991874+00:00", "element": 543, "name": "Diarra", "field": "chance_of_playing_this_round", "from": 0, "to": 50}
 {"at": "2026-12-05T13:26:15.991874+00:00", "element": 552, "name": "Brobbey", "field": "chance_of_playing_this_round", "from": 0, "to": 50}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 639, "name": "Andr\u00e9s", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 639, "name": "Andr\u00e9s", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 639, "name": "Andr\u00e9s", "field": "news", "from": "", "to": "Suspended until 20 Dec"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 278, "name": "Hughes", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 278, "name": "Hughes", "field": "chance_of_playing_next_round", "from": 50, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 278, "name": "Hughes", "field": "news", "from": "Groin injury - 50% chance of playing", "to": ""}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 282, "name": "Giles", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 282, "name": "Giles", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 282, "name": "Giles", "field": "news", "from": "Thigh injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 289, "name": "Crooks", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 289, "name": "Crooks", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 289, "name": "Crooks", "field": "news", "from": "Head injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 295, "name": "McBurnie", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 295, "name": "McBurnie", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 295, "name": "McBurnie", "field": "news", "from": "Suspended until 14 Dec", "to": ""}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 586, "name": "Mendy", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 586, "name": "Mendy", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 586, "name": "Mendy", "field": "news", "from": "Head injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 638, "name": "Norton-Cuffy", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 638, "name": "Norton-Cuffy", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 638, "name": "Norton-Cuffy", "field": "news", "from": "Knee injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 331, "name": "Gudmundsson", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 331, "name": "Gudmundsson", "field": "chance_of_playing_next_round", "from": 50, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 331, "name": "Gudmundsson", "field": "news", "from": "Back injury - 50% chance of playing", "to": ""}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 336, "name": "Okafor", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 336, "name": "Okafor", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 336, "name": "Okafor", "field": "news", "from": "", "to": "Knock - 75% chance of playing"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 372, "name": "Mac Allister", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 372, "name": "Mac Allister", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 372, "name": "Mac Allister", "field": "news", "from": "", "to": "Suspended until 19 Dec"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 627, "name": "Barcola", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 627, "name": "Barcola", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 627, "name": "Barcola", "field": "news", "from": "", "to": "Suspended until 19 Dec"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 418, "name": "Maguire", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 418, "name": "Maguire", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 418, "name": "Maguire", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 420, "name": "Yoro", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 420, "name": "Yoro", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 420, "name": "Yoro", "field": "news", "from": "", "to": "Hamstring injury - 75% chance of playing"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 422, "name": "Mazraoui", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 422, "name": "Mazraoui", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 422, "name": "Mazraoui", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 167, "name": "Delap", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 167, "name": "Delap", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-05T21:25:58.089368+00:00", "element": 167, "name": "Delap", "field": "news", "from": "Suspended until 13 Dec", "to": ""}
