@@ -7,3 +7,4 @@
   "cleanUrls": true,
   "ignoreCommand": "case \"$VERCEL_GIT_COMMIT_MESSAGE\" in \"Data snapshot \"*) exit 0 ;; *) exit 1 ;; esac"
 }
+
