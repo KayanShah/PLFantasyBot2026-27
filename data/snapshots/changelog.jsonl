@@ -5354,3 +5354,6 @@
 {"at": "2026-12-06T02:38:24.396194+00:00", "element": 498, "name": "Senesi", "field": "now_cost", "from": 57, "to": 56}
 {"at": "2026-12-06T02:38:24.396194+00:00", "element": 548, "name": "Rigg", "field": "now_cost", "from": 48, "to": 47}
 {"at": "2026-12-06T02:38:24.396194+00:00", "element": 668, "name": "Tutierov", "field": "now_cost", "from": 47, "to": 46}
+{"at": "2026-12-06T11:36:17.216227+00:00", "element": 33, "name": "Mings", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-06T11:36:17.216227+00:00", "element": 33, "name": "Mings", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-06T11:36:17.216227+00:00", "element": 33, "name": "Mings", "field": "news", "from": "", "to": "Hamstring injury - 75% chance of playing"}
