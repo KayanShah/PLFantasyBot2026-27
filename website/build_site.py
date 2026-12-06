@@ -70,6 +70,8 @@ TEMPLATE = """<!doctype html>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PLFantasyBot</title>
+  <meta name="description" content="PLFantasyBot: five Fantasy Premier League strategies for 2026-27, each with a validated 2025-26 backtest and a gameweek-by-gameweek squad history." />
+  <link rel="canonical" href="https://plfantasy.kayanshah.com/" />
   <style>
     :root {
       --bg: #f5f5f7;
