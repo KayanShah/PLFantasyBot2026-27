@@ -37,7 +37,7 @@ CALENDAR_PATH = DATA_DIR / "live_gameweek_calendar.json"
 SQUAD_PATH = DATA_DIR / "live_squads_balanced.json"
 SENT_LOG_PATH = DATA_DIR / "reminders_sent.json"
 ADMIN_STATUS_PATH = DATA_DIR / "admin_status.json"
-SITE_URL = "https://plfantasybot2026-27.vercel.app"
+SITE_URL = "https://plfantasy.kayanshah.com"
 
 RESEND_API = "https://api.resend.com/emails"
 
