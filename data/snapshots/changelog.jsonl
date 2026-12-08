@@ -5411,3 +5411,22 @@
 {"at": "2026-12-07T02:00:11.157548+00:00", "element": 487, "name": "Dominguez", "field": "now_cost", "from": 48, "to": 47}
 {"at": "2026-12-07T02:00:11.157548+00:00", "element": 455, "name": "Tonali", "field": "now_cost", "from": 53, "to": 52}
 {"at": "2026-12-07T02:00:11.157548+00:00", "element": 514, "name": "Tel", "field": "news", "from": "Ankle injury - Expected back 6 Dec", "to": "Ankle injury - Unknown return date"}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 10, "name": "White", "field": "now_cost", "from": 53, "to": 52}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 46, "name": "Barkley", "field": "now_cost", "from": 49, "to": 48}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 123, "name": "Hinshelwood", "field": "now_cost", "from": 59, "to": 58}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 182, "name": "Amenda", "field": "now_cost", "from": 39, "to": 38}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 188, "name": "Torp", "field": "now_cost", "from": 53, "to": 52}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 254, "name": "Robinson", "field": "now_cost", "from": 44, "to": 43}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 569, "name": "Gonzalo", "field": "now_cost", "from": 57, "to": 56}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 419, "name": "Martinez", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 419, "name": "Martinez", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 419, "name": "Martinez", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 420, "name": "Yoro", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 420, "name": "Yoro", "field": "chance_of_playing_next_round", "from": 50, "to": 0}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 420, "name": "Yoro", "field": "news", "from": "Hamstring injury - 50% chance of playing", "to": "Hamstring injury - Unknown return date"}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 423, "name": "Shaw", "field": "chance_of_playing_next_round", "from": 50, "to": 75}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 423, "name": "Shaw", "field": "news", "from": "Unspecified injury - 50% chance of playing", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 429, "name": "Rashford", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 429, "name": "Rashford", "field": "chance_of_playing_next_round", "from": 0, "to": 75}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 429, "name": "Rashford", "field": "news", "from": "Hip injury - Unknown return date", "to": "Hip injury - 75% chance of playing"}
+{"at": "2026-12-08T00:43:06.404252+00:00", "element": 480, "name": "Gibbs-White", "field": "now_cost", "from": 79, "to": 80}
