@@ -5442,3 +5442,5 @@
 {"at": "2026-12-08T23:21:04.789567+00:00", "element": 423, "name": "Shaw", "field": "status", "from": "d", "to": "a"}
 {"at": "2026-12-08T23:21:04.789567+00:00", "element": 423, "name": "Shaw", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
 {"at": "2026-12-08T23:21:04.789567+00:00", "element": 423, "name": "Shaw", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-09T07:51:40.611506+00:00", "element": 33, "name": "Mings", "field": "now_cost", "from": 45, "to": 44}
+{"at": "2026-12-09T07:51:40.611506+00:00", "element": 86, "name": "Lewis-Potter", "field": "now_cost", "from": 55, "to": 56}
