@@ -5481,3 +5481,82 @@
 {"at": "2026-12-11T04:40:23.374694+00:00", "element": 545, "name": "Sadiki", "field": "status", "from": "a", "to": "d"}
 {"at": "2026-12-11T04:40:23.374694+00:00", "element": 545, "name": "Sadiki", "field": "chance_of_playing_next_round", "from": null, "to": 75}
 {"at": "2026-12-11T04:40:23.374694+00:00", "element": 545, "name": "Sadiki", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 12, "name": "Saka", "field": "news", "from": "Thigh injury - Expected back 20 Dec", "to": "Thigh injury - Expected back 27 Dec"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 19, "name": "Zubimendi", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 19, "name": "Zubimendi", "field": "chance_of_playing_next_round", "from": 0, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 19, "name": "Zubimendi", "field": "news", "from": "Hamstring injury - Expected back 13 Dec", "to": "Hamstring injury - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 596, "name": "Ruggeri", "field": "status", "from": "i", "to": "a"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 596, "name": "Ruggeri", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 596, "name": "Ruggeri", "field": "news", "from": "Hamstring injury - Expected back 13 Dec", "to": ""}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 84, "name": "Collins", "field": "news", "from": "Knee injury - Expected back 12 Dec", "to": "Knee injury - Expected back 19 Dec"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 90, "name": "Hickey", "field": "news", "from": "Hamstring injury - Expected back 12 Dec", "to": "Hamstring injury - Expected back 19 Dec"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 93, "name": "Schuster", "field": "status", "from": "a", "to": "i"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 93, "name": "Schuster", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 93, "name": "Schuster", "field": "news", "from": "", "to": "Knock - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 99, "name": "Milambo", "field": "news", "from": "Lack of match fitness - Expected back 12 Dec", "to": "Lack of match fitness - Expected back 19 Dec"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 107, "name": "Furo", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 107, "name": "Furo", "field": "chance_of_playing_next_round", "from": 0, "to": 25}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 107, "name": "Furo", "field": "news", "from": "Unspecified injury - Unknown return date", "to": "Foot injury - 25% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 108, "name": "Wilson", "field": "news", "from": "Ankle injury - Expected back 12 Dec", "to": "Ankle injury - Expected back 19 Dec"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 116, "name": "Dunk", "field": "news", "from": "Unspecified injury - Unknown return date", "to": "Hip injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 126, "name": "O'Riley", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 126, "name": "O'Riley", "field": "chance_of_playing_next_round", "from": 0, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 126, "name": "O'Riley", "field": "news", "from": "Ankle injury - Unknown return date", "to": "Ankle injury - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 137, "name": "Tzimas", "field": "chance_of_playing_next_round", "from": 25, "to": 50}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 137, "name": "Tzimas", "field": "news", "from": "Lack of match fitness - 25% chance of playing", "to": "Lack of match fitness - 50% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 605, "name": "Yalcouy\u00e9", "field": "news", "from": "Unspecified injury - Unknown return date", "to": "Knee injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 200, "name": "Lacroix", "field": "status", "from": "i", "to": "a"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 200, "name": "Lacroix", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 200, "name": "Lacroix", "field": "news", "from": "Hamstring injury - Unknown return date", "to": ""}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 182, "name": "Amenda", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 182, "name": "Amenda", "field": "chance_of_playing_next_round", "from": 0, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 182, "name": "Amenda", "field": "news", "from": "Calf injury - Unknown return date", "to": "Calf injury - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 253, "name": "Andersen", "field": "status", "from": "i", "to": "a"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 253, "name": "Andersen", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 253, "name": "Andersen", "field": "news", "from": "Unspecified injury - Unknown return date", "to": ""}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 262, "name": "Smith Rowe", "field": "news", "from": "Hip injury - Expected back 12 Dec", "to": "Hip injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 268, "name": "King", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 268, "name": "King", "field": "chance_of_playing_next_round", "from": 75, "to": 0}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 268, "name": "King", "field": "news", "from": "Ankle injury - 75% chance of playing", "to": "Ankle injury - Expected back 16 Jan"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 269, "name": "Sessegnon", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 269, "name": "Sessegnon", "field": "chance_of_playing_next_round", "from": 75, "to": 0}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 269, "name": "Sessegnon", "field": "news", "from": "Thigh injury - 75% chance of playing", "to": "Thigh injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 635, "name": "Larsson", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 635, "name": "Larsson", "field": "chance_of_playing_next_round", "from": 75, "to": 0}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 635, "name": "Larsson", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Muscular injury - Expected back 26 Dec"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 308, "name": "Furlong", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 308, "name": "Furlong", "field": "chance_of_playing_next_round", "from": 50, "to": 0}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 308, "name": "Furlong", "field": "news", "from": "Knee injury - 50% chance of playing", "to": "Knee injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 335, "name": "Stach", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 335, "name": "Stach", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 335, "name": "Stach", "field": "news", "from": "", "to": "Hip injury - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 336, "name": "Okafor", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 336, "name": "Okafor", "field": "chance_of_playing_next_round", "from": 75, "to": 0}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 336, "name": "Okafor", "field": "news", "from": "Knock - 75% chance of playing", "to": "Thigh injury - Expected back 1 Jan"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 337, "name": "Aaronson", "field": "status", "from": "a", "to": "i"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 337, "name": "Aaronson", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 337, "name": "Aaronson", "field": "news", "from": "", "to": "Foot injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 343, "name": "James", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 343, "name": "James", "field": "chance_of_playing_next_round", "from": 0, "to": 50}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 343, "name": "James", "field": "news", "from": "Hamstring injury - Unknown return date", "to": "Hamstring injury - 50% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 347, "name": "Nmecha", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 347, "name": "Nmecha", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 347, "name": "Nmecha", "field": "news", "from": "", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 356, "name": "Virgil", "field": "chance_of_playing_next_round", "from": 75, "to": 50}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 356, "name": "Virgil", "field": "news", "from": "Knee injury - 75% chance of playing", "to": "Knee injury - 50% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 360, "name": "Bradley", "field": "news", "from": "Knee injury - Expected back 12 Dec", "to": "Knee injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 363, "name": "Leoni", "field": "news", "from": "Knee injury - Expected back 12 Dec", "to": "Knee injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 419, "name": "Martinez", "field": "chance_of_playing_next_round", "from": 75, "to": 25}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 419, "name": "Martinez", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Unspecified injury - 25% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 491, "name": "Igor Jesus", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 491, "name": "Igor Jesus", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 491, "name": "Igor Jesus", "field": "news", "from": "", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 536, "name": "Reinildo", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 536, "name": "Reinildo", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 536, "name": "Reinildo", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "news", "from": "Knee injury - Expected back 13 Dec", "to": "Knee injury - Unknown return date"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 543, "name": "Diarra", "field": "chance_of_playing_next_round", "from": 50, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 543, "name": "Diarra", "field": "news", "from": "Muscular injury - 50% chance of playing", "to": "Muscular injury - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 545, "name": "Sadiki", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Calf injury - 75% chance of playing"}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 552, "name": "Brobbey", "field": "chance_of_playing_next_round", "from": 50, "to": 75}
+{"at": "2026-12-11T21:48:18.650062+00:00", "element": 552, "name": "Brobbey", "field": "news", "from": "Muscular injury - 50% chance of playing", "to": "Muscular injury - 75% chance of playing"}
