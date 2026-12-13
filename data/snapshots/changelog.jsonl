@@ -5577,3 +5577,120 @@
 {"at": "2026-12-12T11:46:06.552351+00:00", "element": 400, "name": "Doku", "field": "now_cost", "from": 75, "to": 74}
 {"at": "2026-12-12T11:46:06.552351+00:00", "element": 427, "name": "Mbeumo", "field": "now_cost", "from": 77, "to": 76}
 {"at": "2026-12-12T11:46:06.552351+00:00", "element": 428, "name": "Cunha", "field": "now_cost", "from": 77, "to": 78}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 4, "name": "Gabriel", "field": "now_cost", "from": 82, "to": 83}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 19, "name": "Zubimendi", "field": "chance_of_playing_this_round", "from": 0, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 33, "name": "Mings", "field": "chance_of_playing_this_round", "from": null, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 596, "name": "Ruggeri", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 68, "name": "Tavernier", "field": "now_cost", "from": 70, "to": 69}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 79, "name": "Evanilson", "field": "now_cost", "from": 68, "to": 67}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 87, "name": "Ajer", "field": "now_cost", "from": 46, "to": 47}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 87, "name": "Ajer", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 87, "name": "Ajer", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 87, "name": "Ajer", "field": "news", "from": "", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 93, "name": "Schuster", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 95, "name": "O.Dango", "field": "now_cost", "from": 62, "to": 63}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 99, "name": "Milambo", "field": "status", "from": "i", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 99, "name": "Milambo", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 99, "name": "Milambo", "field": "news", "from": "Lack of match fitness - Expected back 19 Dec", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 102, "name": "Yarmoliuk", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 102, "name": "Yarmoliuk", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 102, "name": "Yarmoliuk", "field": "news", "from": "", "to": "Concussion - 75% chance of playing"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 107, "name": "Furo", "field": "chance_of_playing_this_round", "from": 0, "to": 25}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 126, "name": "O'Riley", "field": "chance_of_playing_this_round", "from": 0, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 127, "name": "Gomez", "field": "now_cost", "from": 51, "to": 50}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 137, "name": "Tzimas", "field": "chance_of_playing_this_round", "from": 25, "to": 50}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 639, "name": "Andr\u00e9s", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 170, "name": "Emegha", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 170, "name": "Emegha", "field": "chance_of_playing_next_round", "from": 100, "to": 50}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 170, "name": "Emegha", "field": "news", "from": "", "to": "Hamstring injury - 50% chance of playing"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 200, "name": "Lacroix", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 110, "name": "Rushworth", "field": "now_cost", "from": 45, "to": 44}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 173, "name": "Thomas", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 175, "name": "van Ewijk", "field": "now_cost", "from": 39, "to": 38}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 182, "name": "Amenda", "field": "chance_of_playing_this_round", "from": 0, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 42, "name": "Guessand", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 223, "name": "Mateta", "field": "now_cost", "from": 63, "to": 64}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 555, "name": "Matthews", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 577, "name": "Tomiyasu", "field": "chance_of_playing_this_round", "from": 50, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 588, "name": "Khalaili", "field": "now_cost", "from": 50, "to": 49}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 643, "name": "Chilwell", "field": "chance_of_playing_this_round", "from": 100, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 229, "name": "Tarkowski", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 251, "name": "Lecomte", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 253, "name": "Andersen", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 257, "name": "Bassey", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 257, "name": "Bassey", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 257, "name": "Bassey", "field": "chance_of_playing_this_round", "from": null, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 257, "name": "Bassey", "field": "news", "from": "Suspended until 19 Dec", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 268, "name": "King", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 269, "name": "Sessegnon", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 635, "name": "Larsson", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 278, "name": "Hughes", "field": "chance_of_playing_this_round", "from": 50, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 282, "name": "Giles", "field": "chance_of_playing_this_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 289, "name": "Crooks", "field": "chance_of_playing_this_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 295, "name": "McBurnie", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 340, "name": "Gelhardt", "field": "chance_of_playing_this_round", "from": 0, "to": 50}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 576, "name": "Stroud", "field": "chance_of_playing_this_round", "from": 25, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 586, "name": "Mendy", "field": "chance_of_playing_this_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 638, "name": "Norton-Cuffy", "field": "chance_of_playing_this_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 308, "name": "Furlong", "field": "chance_of_playing_this_round", "from": 50, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 564, "name": "Scherpen", "field": "now_cost", "from": 44, "to": 43}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 331, "name": "Gudmundsson", "field": "chance_of_playing_this_round", "from": 50, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 335, "name": "Stach", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 335, "name": "Stach", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 335, "name": "Stach", "field": "chance_of_playing_this_round", "from": 100, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 335, "name": "Stach", "field": "news", "from": "Hip injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 336, "name": "Okafor", "field": "now_cost", "from": 58, "to": 57}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 336, "name": "Okafor", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 337, "name": "Aaronson", "field": "chance_of_playing_this_round", "from": null, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 343, "name": "James", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 343, "name": "James", "field": "chance_of_playing_next_round", "from": 50, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 343, "name": "James", "field": "chance_of_playing_this_round", "from": 0, "to": 50}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 343, "name": "James", "field": "news", "from": "Hamstring injury - 50% chance of playing", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 347, "name": "Nmecha", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 347, "name": "Nmecha", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 347, "name": "Nmecha", "field": "chance_of_playing_this_round", "from": null, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 347, "name": "Nmecha", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 356, "name": "Virgil", "field": "chance_of_playing_this_round", "from": 100, "to": 50}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 367, "name": "Gakpo", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 372, "name": "Mac Allister", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 372, "name": "Mac Allister", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 372, "name": "Mac Allister", "field": "chance_of_playing_this_round", "from": null, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 372, "name": "Mac Allister", "field": "news", "from": "Suspended until 19 Dec", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 627, "name": "Barcola", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 627, "name": "Barcola", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 627, "name": "Barcola", "field": "chance_of_playing_this_round", "from": null, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 627, "name": "Barcola", "field": "news", "from": "Suspended until 19 Dec", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 406, "name": "Kova\u010di\u0107", "field": "chance_of_playing_this_round", "from": 100, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 131, "name": "Baleba", "field": "now_cost", "from": 49, "to": 48}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 419, "name": "Martinez", "field": "chance_of_playing_this_round", "from": 100, "to": 25}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 420, "name": "Yoro", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 422, "name": "Mazraoui", "field": "chance_of_playing_this_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 426, "name": "B.Fernandes", "field": "now_cost", "from": 116, "to": 117}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 429, "name": "Rashford", "field": "chance_of_playing_this_round", "from": 0, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 432, "name": "Mainoo", "field": "chance_of_playing_this_round", "from": 100, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 450, "name": "Livramento", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 453, "name": "Barnes", "field": "now_cost", "from": 64, "to": 65}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 454, "name": "Elanga", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 454, "name": "Elanga", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 454, "name": "Elanga", "field": "news", "from": "", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 458, "name": "Joelinton", "field": "chance_of_playing_this_round", "from": 50, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 460, "name": "Willock", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 460, "name": "Willock", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 460, "name": "Willock", "field": "news", "from": "", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 462, "name": "Steur", "field": "now_cost", "from": 47, "to": 46}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 462, "name": "Steur", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 462, "name": "Steur", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 462, "name": "Steur", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 593, "name": "Dedi\u0107", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 593, "name": "Dedi\u0107", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 593, "name": "Dedi\u0107", "field": "chance_of_playing_this_round", "from": 100, "to": 0}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 593, "name": "Dedi\u0107", "field": "news", "from": "Suspended until 19 Dec", "to": ""}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 634, "name": "Fernandez-Pardo", "field": "chance_of_playing_this_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 167, "name": "Delap", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 491, "name": "Igor Jesus", "field": "chance_of_playing_this_round", "from": 100, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 514, "name": "Tel", "field": "chance_of_playing_this_round", "from": 0, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 533, "name": "Mukiele", "field": "chance_of_playing_this_round", "from": 75, "to": 100}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 536, "name": "Reinildo", "field": "chance_of_playing_this_round", "from": 100, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 543, "name": "Diarra", "field": "chance_of_playing_this_round", "from": 50, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 545, "name": "Sadiki", "field": "chance_of_playing_this_round", "from": null, "to": 75}
+{"at": "2026-12-13T04:08:06.274609+00:00", "element": 552, "name": "Brobbey", "field": "chance_of_playing_this_round", "from": 50, "to": 75}
