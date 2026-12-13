@@ -5694,3 +5694,63 @@
 {"at": "2026-12-13T04:08:06.274609+00:00", "element": 543, "name": "Diarra", "field": "chance_of_playing_this_round", "from": 50, "to": 75}
 {"at": "2026-12-13T04:08:06.274609+00:00", "element": 545, "name": "Sadiki", "field": "chance_of_playing_this_round", "from": null, "to": 75}
 {"at": "2026-12-13T04:08:06.274609+00:00", "element": 552, "name": "Brobbey", "field": "chance_of_playing_this_round", "from": 50, "to": 75}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 37, "name": "Lindel\u00f6f", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 37, "name": "Lindel\u00f6f", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 37, "name": "Lindel\u00f6f", "field": "news", "from": "", "to": "Hamstring injury - 75% chance of playing"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 160, "name": "Garnacho", "field": "status", "from": "a", "to": "n"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 160, "name": "Garnacho", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 160, "name": "Garnacho", "field": "news", "from": "", "to": "Ineligible to face parent club - Expected back 21 Dec"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 618, "name": "Goretzka", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 618, "name": "Goretzka", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 618, "name": "Goretzka", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 126, "name": "O'Riley", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 126, "name": "O'Riley", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 126, "name": "O'Riley", "field": "news", "from": "Ankle injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 639, "name": "Andr\u00e9s", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 639, "name": "Andr\u00e9s", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 639, "name": "Andr\u00e9s", "field": "news", "from": "Suspended until 20 Dec", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 159, "name": "Caicedo", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 159, "name": "Caicedo", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 159, "name": "Caicedo", "field": "news", "from": "", "to": "Back injury - 75% chance of playing"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 182, "name": "Amenda", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 182, "name": "Amenda", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 182, "name": "Amenda", "field": "news", "from": "Calf injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 575, "name": "Yirenkyi", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 575, "name": "Yirenkyi", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 575, "name": "Yirenkyi", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 643, "name": "Chilwell", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 643, "name": "Chilwell", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 643, "name": "Chilwell", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 416, "name": "De Ligt", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 416, "name": "De Ligt", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 416, "name": "De Ligt", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 428, "name": "Cunha", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 428, "name": "Cunha", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 428, "name": "Cunha", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 429, "name": "Rashford", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 429, "name": "Rashford", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 429, "name": "Rashford", "field": "news", "from": "Hip injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 432, "name": "Mainoo", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 432, "name": "Mainoo", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 432, "name": "Mainoo", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 472, "name": "Murillo", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 472, "name": "Murillo", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 472, "name": "Murillo", "field": "news", "from": "", "to": "Suspended until 27 Dec"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 536, "name": "Reinildo", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 536, "name": "Reinildo", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 536, "name": "Reinildo", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 541, "name": "Meunier", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 541, "name": "Meunier", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 541, "name": "Meunier", "field": "news", "from": "Suspended until 20 Dec", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 543, "name": "Diarra", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 543, "name": "Diarra", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 543, "name": "Diarra", "field": "news", "from": "Muscular injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 549, "name": "Talbi", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 549, "name": "Talbi", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 549, "name": "Talbi", "field": "news", "from": "", "to": "Thigh injury - 75% chance of playing"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 552, "name": "Brobbey", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 552, "name": "Brobbey", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 552, "name": "Brobbey", "field": "news", "from": "Muscular injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 553, "name": "Isidor", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 553, "name": "Isidor", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-13T19:24:50.096177+00:00", "element": 553, "name": "Isidor", "field": "news", "from": "", "to": "Hamstring injury - 75% chance of playing"}
