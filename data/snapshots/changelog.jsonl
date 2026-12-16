@@ -5972,3 +5972,6 @@
 {"at": "2026-12-16T02:33:44.320285+00:00", "element": 673, "name": "Browne", "field": "status", "from": "a", "to": "i"}
 {"at": "2026-12-16T02:33:44.320285+00:00", "element": 673, "name": "Browne", "field": "chance_of_playing_next_round", "from": null, "to": 0}
 {"at": "2026-12-16T02:33:44.320285+00:00", "element": 673, "name": "Browne", "field": "news", "from": "", "to": "Ankle injury - Unknown return date"}
+{"at": "2026-12-16T22:17:35.061321+00:00", "element": 207, "name": "Mingueza", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-16T22:17:35.061321+00:00", "element": 207, "name": "Mingueza", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-16T22:17:35.061321+00:00", "element": 207, "name": "Mingueza", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": ""}
