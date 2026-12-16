@@ -5960,3 +5960,15 @@
 {"at": "2026-12-15T06:22:04.918937+00:00", "fixture": 370, "name": "TOT v MUN (GW37)", "field": "team_h_difficulty", "from": 3, "to": 2}
 {"at": "2026-12-15T06:22:04.918937+00:00", "fixture": 374, "name": "COV v NFO (GW38)", "field": "team_h_difficulty", "from": 3, "to": 2}
 {"at": "2026-12-15T06:22:04.918937+00:00", "fixture": 376, "name": "HUL v NEW (GW38)", "field": "team_a_difficulty", "from": 2, "to": 3}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 625, "name": "Cairns", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 355, "name": "Davies", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 363, "name": "Leoni", "field": "news", "from": "Knee injury - Unknown return date", "to": "Knee injury - Expected back 30 Dec"}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 374, "name": "Endo", "field": "status", "from": "a", "to": "i"}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 374, "name": "Endo", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 374, "name": "Endo", "field": "news", "from": "", "to": "Muscular injury - Expected back 30 Jan"}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 147, "name": "Tosin", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Calf injury - 75% chance of playing"}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 532, "name": "Ballard", "field": "news", "from": "Hamstring injury - Unknown return date", "to": "Hamstring injury - Expected back 2 Jan"}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 547, "name": "Mundle", "field": "news", "from": "Knee injury - Unknown return date", "to": "Knee injury - Expected back 2 Jan"}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 673, "name": "Browne", "field": "status", "from": "a", "to": "i"}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 673, "name": "Browne", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-16T02:33:44.320285+00:00", "element": 673, "name": "Browne", "field": "news", "from": "", "to": "Ankle injury - Unknown return date"}
