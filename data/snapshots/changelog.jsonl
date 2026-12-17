@@ -5979,3 +5979,11 @@
 {"at": "2026-12-17T02:42:19.827363+00:00", "element": 649, "name": "Maitland-Niles", "field": "now_cost", "from": 44, "to": 43}
 {"at": "2026-12-17T02:42:19.827363+00:00", "element": 315, "name": "Fatawu", "field": "now_cost", "from": 54, "to": 53}
 {"at": "2026-12-17T02:42:19.827363+00:00", "element": 318, "name": "Philogene", "field": "now_cost", "from": 54, "to": 53}
+{"at": "2026-12-17T09:27:47.147793+00:00", "element": 548, "name": "Rigg", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-17T09:27:47.147793+00:00", "element": 548, "name": "Rigg", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-17T09:27:47.147793+00:00", "element": 548, "name": "Rigg", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-17T09:27:47.147793+00:00", "element": 549, "name": "Talbi", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-17T09:27:47.147793+00:00", "element": 549, "name": "Talbi", "field": "chance_of_playing_next_round", "from": 75, "to": 0}
+{"at": "2026-12-17T09:27:47.147793+00:00", "element": 549, "name": "Talbi", "field": "news", "from": "Hamstring injury - 75% chance of playing", "to": "Hamstring injury - Expected back 16 Jan"}
+{"at": "2026-12-17T09:27:47.147793+00:00", "element": 553, "name": "Isidor", "field": "chance_of_playing_next_round", "from": 75, "to": 50}
+{"at": "2026-12-17T09:27:47.147793+00:00", "element": 553, "name": "Isidor", "field": "news", "from": "Hamstring injury - 75% chance of playing", "to": "Hamstring injury - 50% chance of playing"}
