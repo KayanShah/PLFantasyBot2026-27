@@ -6016,3 +6016,6 @@
 {"at": "2026-12-17T15:59:52.110197+00:00", "element": 346, "name": "Calvert-Lewin", "field": "news", "from": "", "to": "Knock - 75% chance of playing"}
 {"at": "2026-12-17T15:59:52.110197+00:00", "element": 553, "name": "Isidor", "field": "chance_of_playing_next_round", "from": 50, "to": 75}
 {"at": "2026-12-17T15:59:52.110197+00:00", "element": 553, "name": "Isidor", "field": "news", "from": "Hamstring injury - 50% chance of playing", "to": "Hamstring injury - 75% chance of playing"}
+{"at": "2026-12-17T23:50:27.347104+00:00", "element": 282, "name": "Giles", "field": "status", "from": "a", "to": "i"}
+{"at": "2026-12-17T23:50:27.347104+00:00", "element": 282, "name": "Giles", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-12-17T23:50:27.347104+00:00", "element": 282, "name": "Giles", "field": "news", "from": "", "to": "Calf injury - Expected back 26 Dec"}
