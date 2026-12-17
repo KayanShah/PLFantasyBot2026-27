@@ -5975,3 +5975,7 @@
 {"at": "2026-12-16T22:17:35.061321+00:00", "element": 207, "name": "Mingueza", "field": "status", "from": "d", "to": "a"}
 {"at": "2026-12-16T22:17:35.061321+00:00", "element": 207, "name": "Mingueza", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
 {"at": "2026-12-16T22:17:35.061321+00:00", "element": 207, "name": "Mingueza", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-17T02:42:19.827363+00:00", "element": 15, "name": "\u00d8degaard", "field": "now_cost", "from": 66, "to": 67}
+{"at": "2026-12-17T02:42:19.827363+00:00", "element": 649, "name": "Maitland-Niles", "field": "now_cost", "from": 44, "to": 43}
+{"at": "2026-12-17T02:42:19.827363+00:00", "element": 315, "name": "Fatawu", "field": "now_cost", "from": 54, "to": 53}
+{"at": "2026-12-17T02:42:19.827363+00:00", "element": 318, "name": "Philogene", "field": "now_cost", "from": 54, "to": 53}
