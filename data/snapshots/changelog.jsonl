@@ -6021,3 +6021,6 @@
 {"at": "2026-12-17T23:50:27.347104+00:00", "element": 282, "name": "Giles", "field": "news", "from": "", "to": "Calf injury - Expected back 26 Dec"}
 {"at": "2026-12-18T04:43:41.727054+00:00", "element": 208, "name": "Sarr", "field": "now_cost", "from": 62, "to": 61}
 {"at": "2026-12-18T04:43:41.727054+00:00", "element": 305, "name": "Davis", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-18T11:01:00.279051+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-18T11:01:00.279051+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "chance_of_playing_next_round", "from": 0, "to": 50}
+{"at": "2026-12-18T11:01:00.279051+00:00", "element": 542, "name": "E.Le F\u00e9e", "field": "news", "from": "Knee injury - Unknown return date", "to": "Knee injury - 50% chance of playing"}
