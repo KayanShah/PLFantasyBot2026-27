@@ -6083,3 +6083,14 @@
 {"at": "2026-12-18T16:53:05.514180+00:00", "element": 601, "name": "Williams-Barnett", "field": "status", "from": "a", "to": "i"}
 {"at": "2026-12-18T16:53:05.514180+00:00", "element": 601, "name": "Williams-Barnett", "field": "chance_of_playing_next_round", "from": null, "to": 0}
 {"at": "2026-12-18T16:53:05.514180+00:00", "element": 601, "name": "Williams-Barnett", "field": "news", "from": "", "to": "Fatigue - Expected back 26 Dec"}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 53, "name": "Manzambi", "field": "now_cost", "from": 63, "to": 62}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 79, "name": "Evanilson", "field": "now_cost", "from": 67, "to": 68}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 106, "name": "Thiago", "field": "now_cost", "from": 77, "to": 78}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 124, "name": "Gro\u00df", "field": "now_cost", "from": 63, "to": 64}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 504, "name": "Vuskovic", "field": "now_cost", "from": 55, "to": 56}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 268, "name": "King", "field": "now_cost", "from": 52, "to": 51}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 336, "name": "Okafor", "field": "now_cost", "from": 57, "to": 56}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 356, "name": "Virgil", "field": "now_cost", "from": 65, "to": 64}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 395, "name": "Lewis", "field": "now_cost", "from": 43, "to": 42}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 417, "name": "Dalot", "field": "now_cost", "from": 47, "to": 46}
+{"at": "2026-12-19T00:20:48.478169+00:00", "element": 112, "name": "Van Hecke", "field": "now_cost", "from": 53, "to": 52}
