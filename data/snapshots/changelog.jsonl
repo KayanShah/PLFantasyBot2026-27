@@ -6156,3 +6156,33 @@
 {"at": "2026-12-19T11:43:11.596347+00:00", "element": 552, "name": "Brobbey", "field": "chance_of_playing_this_round", "from": 75, "to": 100}
 {"at": "2026-12-19T11:43:11.596347+00:00", "element": 553, "name": "Isidor", "field": "chance_of_playing_this_round", "from": 100, "to": 75}
 {"at": "2026-12-19T11:43:11.596347+00:00", "element": 673, "name": "Browne", "field": "chance_of_playing_this_round", "from": null, "to": 0}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 82, "name": "Kelleher", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 82, "name": "Kelleher", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 82, "name": "Kelleher", "field": "news", "from": "", "to": "Suspended until 30 Dec"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 254, "name": "Robinson", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 254, "name": "Robinson", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 254, "name": "Robinson", "field": "news", "from": "", "to": "Suspended until 30 Dec"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 331, "name": "Gudmundsson", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 331, "name": "Gudmundsson", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 331, "name": "Gudmundsson", "field": "news", "from": "Knock - 75% chance of playing", "to": ""}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 332, "name": "Justin", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 332, "name": "Justin", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 332, "name": "Justin", "field": "news", "from": "Knock - 75% chance of playing", "to": ""}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 346, "name": "Calvert-Lewin", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 346, "name": "Calvert-Lewin", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 346, "name": "Calvert-Lewin", "field": "news", "from": "Knock - 75% chance of playing", "to": ""}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 447, "name": "Botman", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 447, "name": "Botman", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 447, "name": "Botman", "field": "news", "from": "", "to": "Back injury - 75% chance of playing"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 448, "name": "Burn", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 448, "name": "Burn", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 448, "name": "Burn", "field": "news", "from": "", "to": "Ankle injury - 75% chance of playing"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 454, "name": "Elanga", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 454, "name": "Elanga", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 454, "name": "Elanga", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 460, "name": "Willock", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 460, "name": "Willock", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 460, "name": "Willock", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 464, "name": "Wissa", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 464, "name": "Wissa", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-19T16:47:12.741587+00:00", "element": 464, "name": "Wissa", "field": "news", "from": "", "to": "Suspended until 30 Dec"}
