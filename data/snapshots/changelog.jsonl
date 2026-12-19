@@ -6186,3 +6186,15 @@
 {"at": "2026-12-19T16:47:12.741587+00:00", "element": 464, "name": "Wissa", "field": "status", "from": "a", "to": "s"}
 {"at": "2026-12-19T16:47:12.741587+00:00", "element": 464, "name": "Wissa", "field": "chance_of_playing_next_round", "from": null, "to": 0}
 {"at": "2026-12-19T16:47:12.741587+00:00", "element": 464, "name": "Wissa", "field": "news", "from": "", "to": "Suspended until 30 Dec"}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 69, "name": "Scott", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 69, "name": "Scott", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 69, "name": "Scott", "field": "news", "from": "", "to": "Head injury - 75% chance of playing"}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 580, "name": "Charles", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 580, "name": "Charles", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 580, "name": "Charles", "field": "news", "from": "", "to": "Suspended until 30 Dec"}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 338, "name": "Ampadu", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 338, "name": "Ampadu", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 338, "name": "Ampadu", "field": "news", "from": "", "to": "Suspended until 29 Dec"}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 579, "name": "Araujo", "field": "status", "from": "a", "to": "s"}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 579, "name": "Araujo", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-19T20:07:53.098833+00:00", "element": 579, "name": "Araujo", "field": "news", "from": "", "to": "Suspended until 30 Dec"}
