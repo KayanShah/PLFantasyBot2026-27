@@ -6201,3 +6201,19 @@
 {"at": "2026-12-19T23:20:09.420556+00:00", "element": 593, "name": "Dedi\u0107", "field": "status", "from": "a", "to": "d"}
 {"at": "2026-12-19T23:20:09.420556+00:00", "element": 593, "name": "Dedi\u0107", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
 {"at": "2026-12-19T23:20:09.420556+00:00", "element": 593, "name": "Dedi\u0107", "field": "news", "from": "", "to": "Hamstring injury - 75% chance of playing"}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 45, "name": "McGinn", "field": "now_cost", "from": 54, "to": 53}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 566, "name": "Silva", "field": "now_cost", "from": 52, "to": 53}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 86, "name": "Lewis-Potter", "field": "now_cost", "from": 56, "to": 57}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 115, "name": "De Cuyper", "field": "now_cost", "from": 57, "to": 58}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 172, "name": "Wilson", "field": "now_cost", "from": 44, "to": 43}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 650, "name": "Affengruber", "field": "now_cost", "from": 44, "to": 43}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 286, "name": "Belloumi", "field": "now_cost", "from": 51, "to": 50}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 362, "name": "Jacquet", "field": "now_cost", "from": 52, "to": 53}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 379, "name": "Isak", "field": "now_cost", "from": 93, "to": 92}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 387, "name": "O'Reilly", "field": "now_cost", "from": 62, "to": 61}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 411, "name": "Haaland", "field": "now_cost", "from": 158, "to": 159}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 428, "name": "Cunha", "field": "now_cost", "from": 78, "to": 77}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 473, "name": "Aina", "field": "now_cost", "from": 41, "to": 40}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 512, "name": "Kudus", "field": "now_cost", "from": 65, "to": 64}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 525, "name": "Fernandes", "field": "now_cost", "from": 56, "to": 55}
+{"at": "2026-12-20T02:13:01.901168+00:00", "element": 545, "name": "Sadiki", "field": "now_cost", "from": 48, "to": 47}
