@@ -1,8 +1,18 @@
 {
-  "gw": 7,
+  "gw": 8,
   "picks": [
     {
       "element": 384,
+      "buy_price": 55,
+      "selling_price": 55
+    },
+    {
+      "element": 4,
+      "buy_price": 79,
+      "selling_price": 79
+    },
+    {
+      "element": 472,
       "buy_price": 55,
       "selling_price": 55
     },
@@ -12,34 +22,14 @@
       "selling_price": 60
     },
     {
-      "element": 4,
-      "buy_price": 79,
-      "selling_price": 79
-    },
-    {
-      "element": 112,
-      "buy_price": 49,
-      "selling_price": 49
-    },
-    {
       "element": 115,
       "buy_price": 50,
       "selling_price": 51
     },
     {
-      "element": 426,
-      "buy_price": 119,
-      "selling_price": 118
-    },
-    {
-      "element": 124,
-      "buy_price": 62,
-      "selling_price": 62
-    },
-    {
       "element": 427,
       "buy_price": 79,
-      "selling_price": 78
+      "selling_price": 79
     },
     {
       "element": 453,
@@ -47,38 +37,48 @@
       "selling_price": 61
     },
     {
-      "element": 79,
-      "buy_price": 61,
-      "selling_price": 61
-    },
-    {
-      "element": 379,
-      "buy_price": 91,
-      "selling_price": 90
-    },
-    {
       "element": 236,
       "buy_price": 66,
       "selling_price": 66
     },
     {
-      "element": 249,
-      "buy_price": 57,
-      "selling_price": 57
-    },
-    {
-      "element": 229,
+      "element": 124,
       "buy_price": 62,
       "selling_price": 62
     },
     {
-      "element": 412,
+      "element": 379,
+      "buy_price": 91,
+      "selling_price": 91
+    },
+    {
+      "element": 79,
+      "buy_price": 61,
+      "selling_price": 62
+    },
+    {
+      "element": 426,
+      "buy_price": 119,
+      "selling_price": 117
+    },
+    {
+      "element": 249,
+      "buy_price": 57,
+      "selling_price": 56
+    },
+    {
+      "element": 112,
       "buy_price": 49,
       "selling_price": 49
+    },
+    {
+      "element": 412,
+      "buy_price": 49,
+      "selling_price": 48
     }
   ],
   "transfers": {
-    "bank": 0,
+    "bank": 7,
     "limit": 1
   }
 }
