@@ -1,15 +1,15 @@
 {
-  "gw": 8,
+  "gw": 9,
   "picks": [
     {
-      "element": 384,
+      "element": 226,
       "buy_price": 55,
       "selling_price": 55
     },
     {
-      "element": 356,
-      "buy_price": 65,
-      "selling_price": 64
+      "element": 472,
+      "buy_price": 55,
+      "selling_price": 55
     },
     {
       "element": 229,
@@ -17,9 +17,14 @@
       "selling_price": 62
     },
     {
-      "element": 259,
-      "buy_price": 40,
-      "selling_price": 39
+      "element": 356,
+      "buy_price": 65,
+      "selling_price": 64
+    },
+    {
+      "element": 40,
+      "buy_price": 82,
+      "selling_price": 82
     },
     {
       "element": 453,
@@ -27,14 +32,9 @@
       "selling_price": 61
     },
     {
-      "element": 480,
-      "buy_price": 80,
-      "selling_price": 79
-    },
-    {
-      "element": 268,
-      "buy_price": 56,
-      "selling_price": 56
+      "element": 68,
+      "buy_price": 61,
+      "selling_price": 63
     },
     {
       "element": 124,
@@ -52,9 +52,9 @@
       "selling_price": 78
     },
     {
-      "element": 305,
-      "buy_price": 40,
-      "selling_price": 40
+      "element": 268,
+      "buy_price": 56,
+      "selling_price": 55
     },
     {
       "element": 165,
@@ -62,23 +62,23 @@
       "selling_price": 77
     },
     {
-      "element": 230,
-      "buy_price": 55,
-      "selling_price": 55
+      "element": 305,
+      "buy_price": 40,
+      "selling_price": 40
     },
     {
-      "element": 68,
-      "buy_price": 61,
-      "selling_price": 63
+      "element": 259,
+      "buy_price": 40,
+      "selling_price": 39
     },
     {
-      "element": 226,
+      "element": 384,
       "buy_price": 55,
       "selling_price": 55
     }
   ],
   "transfers": {
-    "bank": 5,
+    "bank": 3,
     "limit": 1
   }
 }
