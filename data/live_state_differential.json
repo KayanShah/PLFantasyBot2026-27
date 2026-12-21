@@ -1,15 +1,10 @@
 {
-  "gw": 11,
+  "gw": 12,
   "picks": [
     {
-      "element": 384,
-      "buy_price": 55,
-      "selling_price": 54
-    },
-    {
-      "element": 112,
-      "buy_price": 52,
-      "selling_price": 52
+      "element": 1,
+      "buy_price": 61,
+      "selling_price": 61
     },
     {
       "element": 356,
@@ -17,14 +12,19 @@
       "selling_price": 64
     },
     {
-      "element": 115,
-      "buy_price": 51,
-      "selling_price": 53
+      "element": 4,
+      "buy_price": 81,
+      "selling_price": 81
     },
     {
-      "element": 15,
-      "buy_price": 67,
-      "selling_price": 67
+      "element": 112,
+      "buy_price": 52,
+      "selling_price": 52
+    },
+    {
+      "element": 366,
+      "buy_price": 77,
+      "selling_price": 77
     },
     {
       "element": 67,
@@ -32,24 +32,24 @@
       "selling_price": 63
     },
     {
-      "element": 68,
-      "buy_price": 61,
-      "selling_price": 64
+      "element": 15,
+      "buy_price": 67,
+      "selling_price": 67
     },
     {
-      "element": 13,
-      "buy_price": 74,
-      "selling_price": 74
+      "element": 68,
+      "buy_price": 61,
+      "selling_price": 65
+    },
+    {
+      "element": 379,
+      "buy_price": 93,
+      "selling_price": 94
     },
     {
       "element": 166,
       "buy_price": 70,
       "selling_price": 71
-    },
-    {
-      "element": 379,
-      "buy_price": 93,
-      "selling_price": 93
     },
     {
       "element": 79,
@@ -62,23 +62,23 @@
       "selling_price": 66
     },
     {
+      "element": 115,
+      "buy_price": 51,
+      "selling_price": 53
+    },
+    {
       "element": 472,
       "buy_price": 55,
       "selling_price": 55
     },
     {
-      "element": 229,
-      "buy_price": 62,
-      "selling_price": 62
-    },
-    {
-      "element": 1,
-      "buy_price": 61,
-      "selling_price": 61
+      "element": 384,
+      "buy_price": 55,
+      "selling_price": 54
     }
   ],
   "transfers": {
-    "bank": 41,
+    "bank": 21,
     "limit": 1
   }
 }
