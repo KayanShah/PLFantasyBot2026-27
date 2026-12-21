@@ -1,5 +1,5 @@
 {
-  "gw": 13,
+  "gw": 14,
   "picks": [
     {
       "element": 226,
@@ -7,54 +7,9 @@
       "selling_price": 55
     },
     {
-      "element": 356,
-      "buy_price": 65,
-      "selling_price": 65
-    },
-    {
-      "element": 112,
-      "buy_price": 51,
+      "element": 566,
+      "buy_price": 52,
       "selling_price": 52
-    },
-    {
-      "element": 472,
-      "buy_price": 55,
-      "selling_price": 55
-    },
-    {
-      "element": 366,
-      "buy_price": 77,
-      "selling_price": 78
-    },
-    {
-      "element": 40,
-      "buy_price": 82,
-      "selling_price": 81
-    },
-    {
-      "element": 68,
-      "buy_price": 61,
-      "selling_price": 65
-    },
-    {
-      "element": 124,
-      "buy_price": 59,
-      "selling_price": 61
-    },
-    {
-      "element": 453,
-      "buy_price": 61,
-      "selling_price": 62
-    },
-    {
-      "element": 411,
-      "buy_price": 156,
-      "selling_price": 156
-    },
-    {
-      "element": 166,
-      "buy_price": 72,
-      "selling_price": 72
     },
     {
       "element": 115,
@@ -62,9 +17,54 @@
       "selling_price": 56
     },
     {
+      "element": 356,
+      "buy_price": 65,
+      "selling_price": 65
+    },
+    {
+      "element": 366,
+      "buy_price": 77,
+      "selling_price": 78
+    },
+    {
+      "element": 124,
+      "buy_price": 59,
+      "selling_price": 61
+    },
+    {
+      "element": 40,
+      "buy_price": 82,
+      "selling_price": 80
+    },
+    {
+      "element": 453,
+      "buy_price": 61,
+      "selling_price": 62
+    },
+    {
+      "element": 68,
+      "buy_price": 61,
+      "selling_price": 65
+    },
+    {
+      "element": 411,
+      "buy_price": 156,
+      "selling_price": 157
+    },
+    {
       "element": 346,
       "buy_price": 61,
-      "selling_price": 61
+      "selling_price": 62
+    },
+    {
+      "element": 166,
+      "buy_price": 72,
+      "selling_price": 71
+    },
+    {
+      "element": 472,
+      "buy_price": 55,
+      "selling_price": 55
     },
     {
       "element": 539,
