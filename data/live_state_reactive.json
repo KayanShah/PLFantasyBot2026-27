@@ -1,20 +1,10 @@
 {
-  "gw": 12,
+  "gw": 13,
   "picks": [
     {
-      "element": 385,
-      "buy_price": 51,
-      "selling_price": 51
-    },
-    {
-      "element": 115,
-      "buy_price": 50,
-      "selling_price": 53
-    },
-    {
-      "element": 4,
-      "buy_price": 79,
-      "selling_price": 80
+      "element": 412,
+      "buy_price": 49,
+      "selling_price": 47
     },
     {
       "element": 112,
@@ -22,9 +12,19 @@
       "selling_price": 51
     },
     {
-      "element": 60,
-      "buy_price": 56,
-      "selling_price": 56
+      "element": 472,
+      "buy_price": 55,
+      "selling_price": 55
+    },
+    {
+      "element": 4,
+      "buy_price": 79,
+      "selling_price": 80
+    },
+    {
+      "element": 366,
+      "buy_price": 77,
+      "selling_price": 78
     },
     {
       "element": 426,
@@ -32,19 +32,19 @@
       "selling_price": 116
     },
     {
-      "element": 366,
-      "buy_price": 77,
-      "selling_price": 77
+      "element": 368,
+      "buy_price": 68,
+      "selling_price": 68
+    },
+    {
+      "element": 236,
+      "buy_price": 66,
+      "selling_price": 66
     },
     {
       "element": 124,
       "buy_price": 62,
       "selling_price": 63
-    },
-    {
-      "element": 15,
-      "buy_price": 67,
-      "selling_price": 67
     },
     {
       "element": 379,
@@ -57,28 +57,28 @@
       "selling_price": 64
     },
     {
-      "element": 236,
-      "buy_price": 66,
-      "selling_price": 66
-    },
-    {
       "element": 249,
       "buy_price": 57,
       "selling_price": 57
     },
     {
-      "element": 472,
-      "buy_price": 55,
-      "selling_price": 55
+      "element": 115,
+      "buy_price": 50,
+      "selling_price": 53
     },
     {
-      "element": 412,
-      "buy_price": 49,
-      "selling_price": 47
+      "element": 60,
+      "buy_price": 56,
+      "selling_price": 57
+    },
+    {
+      "element": 385,
+      "buy_price": 51,
+      "selling_price": 51
     }
   ],
   "transfers": {
-    "bank": 11,
+    "bank": 10,
     "limit": 1
   }
 }
