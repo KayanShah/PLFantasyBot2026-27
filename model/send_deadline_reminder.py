@@ -235,20 +235,41 @@ def is_marked_done(gw: int) -> bool:
     return bool(status.get(str(gw), {}).get("done"))
 
 
-def next_deadline() -> dict | None:
+def next_deadline(now: datetime | None = None) -> dict | None:
+    """
+    First gameweek whose deadline is still ahead. Not the first *unfinished*
+    one: a gameweek stays unfinished until its last fixture is played, long
+    after its deadline, so the old rule kept targeting a deadline that had
+    already gone and no window could ever match (and a calendar left stale
+    for weeks pinned it to GW8 from October onwards).
+    """
+    now = now or datetime.now(timezone.utc)
     calendar = json.loads(CALENDAR_PATH.read_text(encoding="utf-8"))
-    upcoming = [g for g in calendar if not g["finished"]]
+    upcoming = [
+        g for g in calendar
+        if not g["finished"] and datetime.fromisoformat(g["deadline"].replace("Z", "+00:00")) > now
+    ]
     return upcoming[0] if upcoming else None
 
 
-def due_window(deadline: datetime, now: datetime, already_sent: list[str]) -> tuple[str, str] | None:
-    for key, delta, label in WINDOWS:
-        if key in already_sent:
-            continue
-        mark = deadline - delta
-        if mark - WINDOW_SLOP <= now <= mark + WINDOW_SLOP:
-            return key, label
-    return None
+def due_window(deadline: datetime, now: datetime, already_sent: list[str]) -> tuple[str, str, list[str]] | None:
+    """
+    The most urgent window that has been reached and not yet sent, plus every
+    earlier window it supersedes (so those are marked sent and don't fire
+    right after as stale duplicates).
+
+    GitHub's scheduled workflows do not actually run every 30 minutes as the
+    cron says -- gaps of 4-6 hours are normal -- so a +/-35 minute window
+    around each mark was usually missed outright. Any time after a mark and
+    before the deadline now counts.
+    """
+    if now >= deadline:
+        return None
+    reached = [(key, label) for key, delta, label in WINDOWS if now >= deadline - delta and key not in already_sent]
+    if not reached:
+        return None
+    key, label = reached[-1]  # WINDOWS runs 2d, 1d, 12h, 1h: the last one reached is the most urgent
+    return key, label, [k for k, _ in reached]
 
 
 def format_deadline(deadline: datetime) -> str:
@@ -389,7 +410,7 @@ def main() -> None:
     parser.add_argument("--force", action="store_true", help="ignore the sent-log for the matched window")
     args = parser.parse_args()
 
-    event = next_deadline()
+    event = next_deadline(datetime.now(timezone.utc))
     if event is None:
         print("No upcoming gameweek -- nothing to remind about.")
         return
@@ -410,16 +431,25 @@ def main() -> None:
         print(f"GW{gw} deadline {deadline.isoformat()} -- not due for any un-sent window right now.")
         return
 
-    key, label = window
-    print(f"GW{gw}: due for the {label}-before window. Sending...")
+    key, label, covered = window
+    remaining = deadline - now
+    hours = remaining.total_seconds() / 3600
+    if hours >= 36:
+        label = f"{round(hours / 24)} days"
+    elif hours >= 2:
+        label = f"{round(hours)} hours"
+    else:
+        label = f"{max(1, round(remaining.total_seconds() / 60))} minutes"
+    print(f"GW{gw}: due for the {key} window ({label} left). Sending...")
 
     squad = json.loads(SQUAD_PATH.read_text(encoding="utf-8")) if SQUAD_PATH.exists() else None
     html = build_email_html(gw, deadline, label, squad)
     send_email(f"PLFantasyBot: GW{gw} deadline in {label}", html)
 
     log.setdefault(str(gw), [])
-    if key not in log[str(gw)]:
-        log[str(gw)].append(key)
+    for k in covered:
+        if k not in log[str(gw)]:
+            log[str(gw)].append(k)
     save_sent_log(log)
 
 
