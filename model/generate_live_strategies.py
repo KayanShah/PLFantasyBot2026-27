@@ -250,6 +250,20 @@ def score_gameweek_entry(entry: dict, live_results: dict[int, dict], prior_seaso
     return entry
 
 
+def deadline_passed(entry: dict, now: datetime) -> bool:
+    """
+    True once a saved gameweek's deadline has gone, finished or not. Its
+    transfers are locked from that moment -- nothing can change them -- so the
+    shadow state has to treat the squad as the one actually held. Gating the
+    roll-forward on `finished` alone (the provisional "every fixture has a
+    score" signal) left a started-but-unfinished gameweek out of the state, so
+    planning the NEXT gameweek in that window started from a squad two
+    gameweeks stale and re-recommended transfers that were already made.
+    """
+    deadline = entry.get("deadline")
+    return bool(deadline) and now >= datetime.fromisoformat(deadline.replace("Z", "+00:00"))
+
+
 def load_shadow_state(key: str) -> dict | None:
     path = OUT_DIR / f"live_state_{key}.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
@@ -438,7 +452,7 @@ def main() -> None:
         # docstring: persisting a provisional pre-deadline re-plan here is
         # exactly the bug this replaced.
         for g in sorted(gameweeks_history, key=lambda g: g["gw"]):
-            if g["gw"] in finished and g["gw"] > state_gw:
+            if (g["gw"] in finished or deadline_passed(g, now)) and g["gw"] > state_gw:
                 used_free = min(g["transfers"], free_transfers)
                 free_transfers = min(5, (free_transfers - used_free) + 1)
                 state = save_shadow_state_from_entry(key, g, now_cost, free_transfers, state)

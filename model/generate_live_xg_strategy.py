@@ -30,7 +30,7 @@ from pathlib import Path
 
 import train_model
 from generate_live_strategies import (
-    backfill_element_ids, live_player_entry, load_shadow_state, next_planning_gameweek,
+    backfill_element_ids, deadline_passed, live_player_entry, load_shadow_state, next_planning_gameweek,
     provisionally_finished_gws, save_shadow_state, save_shadow_state_from_entry,
     score_gameweek_entry, squad_bank,
 )
@@ -112,7 +112,7 @@ def main() -> None:
     state_gw = state.get("gw", 0) if state else 0
     free_transfers = state["transfers"]["limit"] if state else 1
     for g in sorted(gameweeks_history, key=lambda g: g["gw"]):
-        if g["gw"] in finished and g["gw"] > state_gw:
+        if (g["gw"] in finished or deadline_passed(g, now)) and g["gw"] > state_gw:
             used_free = min(g["transfers"], free_transfers)
             free_transfers = min(5, (free_transfers - used_free) + 1)
             state = save_shadow_state_from_entry(KEY, g, now_cost, free_transfers, state)

@@ -37,42 +37,42 @@
   {
     "gw": 8,
     "deadline": "2026-10-23T17:30:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 9,
     "deadline": "2026-10-31T11:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 10,
     "deadline": "2026-11-06T18:30:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 11,
     "deadline": "2026-11-21T11:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 12,
     "deadline": "2026-11-27T18:30:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 13,
     "deadline": "2026-12-01T18:30:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 14,
     "deadline": "2026-12-05T11:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 15,
     "deadline": "2026-12-12T13:30:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 16,
@@ -101,7 +101,7 @@
   },
   {
     "gw": 21,
-    "deadline": "2027-01-16T13:30:00Z",
+    "deadline": "2027-01-16T11:00:00Z",
     "finished": false
   },
   {
@@ -111,7 +111,7 @@
   },
   {
     "gw": 23,
-    "deadline": "2027-01-30T13:30:00Z",
+    "deadline": "2027-01-30T11:00:00Z",
     "finished": false
   },
   {
