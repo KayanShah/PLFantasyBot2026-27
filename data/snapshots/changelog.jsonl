@@ -6253,3 +6253,15 @@
 {"at": "2026-12-20T23:12:48.186290+00:00", "element": 203, "name": "Canvot", "field": "status", "from": "a", "to": "d"}
 {"at": "2026-12-20T23:12:48.186290+00:00", "element": 203, "name": "Canvot", "field": "chance_of_playing_next_round", "from": null, "to": 75}
 {"at": "2026-12-20T23:12:48.186290+00:00", "element": 203, "name": "Canvot", "field": "news", "from": "", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 15, "name": "\u00d8degaard", "field": "now_cost", "from": 67, "to": 68}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 156, "name": "Neto", "field": "now_cost", "from": 65, "to": 66}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 654, "name": "Graham", "field": "now_cost", "from": 44, "to": 43}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 295, "name": "McBurnie", "field": "now_cost", "from": 56, "to": 55}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 576, "name": "Stroud", "field": "now_cost", "from": 49, "to": 48}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 619, "name": "Palacios", "field": "now_cost", "from": 50, "to": 49}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 346, "name": "Calvert-Lewin", "field": "now_cost", "from": 64, "to": 65}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 390, "name": "R\u00faben", "field": "now_cost", "from": 55, "to": 54}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 398, "name": "Foden", "field": "now_cost", "from": 68, "to": 67}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 399, "name": "Cherki", "field": "now_cost", "from": 75, "to": 74}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 427, "name": "Mbeumo", "field": "now_cost", "from": 76, "to": 75}
+{"at": "2026-12-21T02:29:34.192276+00:00", "element": 522, "name": "Gray", "field": "now_cost", "from": 49, "to": 48}
