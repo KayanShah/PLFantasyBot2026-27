@@ -1,10 +1,20 @@
 {
-  "gw": 14,
+  "gw": 15,
   "picks": [
     {
-      "element": 226,
+      "element": 350,
       "buy_price": 55,
       "selling_price": 55
+    },
+    {
+      "element": 4,
+      "buy_price": 81,
+      "selling_price": 82
+    },
+    {
+      "element": 40,
+      "buy_price": 78,
+      "selling_price": 79
     },
     {
       "element": 115,
@@ -12,14 +22,14 @@
       "selling_price": 54
     },
     {
-      "element": 4,
-      "buy_price": 81,
-      "selling_price": 81
+      "element": 472,
+      "buy_price": 55,
+      "selling_price": 55
     },
     {
-      "element": 356,
-      "buy_price": 65,
-      "selling_price": 65
+      "element": 480,
+      "buy_price": 79,
+      "selling_price": 79
     },
     {
       "element": 124,
@@ -32,19 +42,24 @@
       "selling_price": 66
     },
     {
-      "element": 480,
-      "buy_price": 79,
-      "selling_price": 79
-    },
-    {
-      "element": 40,
-      "buy_price": 78,
-      "selling_price": 79
-    },
-    {
       "element": 15,
       "buy_price": 67,
-      "selling_price": 66
+      "selling_price": 67
+    },
+    {
+      "element": 379,
+      "buy_price": 94,
+      "selling_price": 93
+    },
+    {
+      "element": 346,
+      "buy_price": 64,
+      "selling_price": 64
+    },
+    {
+      "element": 356,
+      "buy_price": 65,
+      "selling_price": 64
     },
     {
       "element": 79,
@@ -52,33 +67,18 @@
       "selling_price": 66
     },
     {
-      "element": 166,
-      "buy_price": 70,
-      "selling_price": 70
-    },
-    {
-      "element": 379,
-      "buy_price": 94,
-      "selling_price": 94
-    },
-    {
-      "element": 472,
-      "buy_price": 55,
-      "selling_price": 55
-    },
-    {
       "element": 112,
       "buy_price": 53,
-      "selling_price": 53
+      "selling_price": 52
     },
     {
-      "element": 350,
+      "element": 226,
       "buy_price": 55,
       "selling_price": 55
     }
   ],
   "transfers": {
-    "bank": 11,
+    "bank": 18,
     "limit": 1
   }
 }

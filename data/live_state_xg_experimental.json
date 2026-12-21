@@ -1,5 +1,5 @@
 {
-  "gw": 14,
+  "gw": 15,
   "picks": [
     {
       "element": 226,
@@ -7,59 +7,9 @@
       "selling_price": 55
     },
     {
-      "element": 566,
-      "buy_price": 52,
-      "selling_price": 52
-    },
-    {
       "element": 115,
       "buy_price": 56,
       "selling_price": 56
-    },
-    {
-      "element": 356,
-      "buy_price": 65,
-      "selling_price": 65
-    },
-    {
-      "element": 366,
-      "buy_price": 77,
-      "selling_price": 78
-    },
-    {
-      "element": 124,
-      "buy_price": 59,
-      "selling_price": 61
-    },
-    {
-      "element": 40,
-      "buy_price": 82,
-      "selling_price": 80
-    },
-    {
-      "element": 453,
-      "buy_price": 61,
-      "selling_price": 62
-    },
-    {
-      "element": 68,
-      "buy_price": 61,
-      "selling_price": 65
-    },
-    {
-      "element": 411,
-      "buy_price": 156,
-      "selling_price": 157
-    },
-    {
-      "element": 346,
-      "buy_price": 61,
-      "selling_price": 62
-    },
-    {
-      "element": 166,
-      "buy_price": 72,
-      "selling_price": 71
     },
     {
       "element": 472,
@@ -72,13 +22,63 @@
       "selling_price": 39
     },
     {
+      "element": 366,
+      "buy_price": 77,
+      "selling_price": 79
+    },
+    {
+      "element": 480,
+      "buy_price": 80,
+      "selling_price": 80
+    },
+    {
+      "element": 453,
+      "buy_price": 61,
+      "selling_price": 63
+    },
+    {
+      "element": 124,
+      "buy_price": 59,
+      "selling_price": 61
+    },
+    {
+      "element": 40,
+      "buy_price": 82,
+      "selling_price": 80
+    },
+    {
+      "element": 411,
+      "buy_price": 156,
+      "selling_price": 157
+    },
+    {
+      "element": 346,
+      "buy_price": 61,
+      "selling_price": 62
+    },
+    {
+      "element": 249,
+      "buy_price": 57,
+      "selling_price": 57
+    },
+    {
+      "element": 356,
+      "buy_price": 65,
+      "selling_price": 64
+    },
+    {
+      "element": 566,
+      "buy_price": 52,
+      "selling_price": 52
+    },
+    {
       "element": 384,
       "buy_price": 55,
       "selling_price": 54
     }
   ],
   "transfers": {
-    "bank": 2,
+    "bank": 1,
     "limit": 1
   }
 }
