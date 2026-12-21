@@ -6266,3 +6266,12 @@
 {"at": "2026-12-21T02:29:34.192276+00:00", "element": 427, "name": "Mbeumo", "field": "now_cost", "from": 76, "to": 75}
 {"at": "2026-12-21T02:29:34.192276+00:00", "element": 522, "name": "Gray", "field": "now_cost", "from": 49, "to": 48}
 {"at": "2026-12-21T09:33:52.201191+00:00", "element": 305, "name": "Davis", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Illness - 75% chance of playing"}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 158, "name": "Gittens", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 158, "name": "Gittens", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 158, "name": "Gittens", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 165, "name": "Jo\u00e3o Pedro", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 165, "name": "Jo\u00e3o Pedro", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 165, "name": "Jo\u00e3o Pedro", "field": "news", "from": "Thigh injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 318, "name": "Philogene", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 318, "name": "Philogene", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-21T19:43:26.230085+00:00", "element": 318, "name": "Philogene", "field": "news", "from": "", "to": "Illness - 75% chance of playing"}
