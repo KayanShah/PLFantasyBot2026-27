@@ -1152,8 +1152,18 @@ TEMPLATE = """<!doctype html>
     el('calendarList').closest('.side-card').style.display = hasCalendar ? '' : 'none';
     if (!hasCalendar) { currentDeadlineISO = null; return; }
 
+    // First gameweek whose deadline is still ahead. Not just the first
+    // unfinished one: a gameweek stays "unfinished" until its last fixture is
+    // played, long after its deadline, and counting down to that deadline
+    // read 00:00:00 for days (GW16, 2026-12-19 to 21).
+    function nextUpcoming(cal) {
+      const now = Date.now();
+      return cal.find(g => !g.finished && new Date(g.deadline).getTime() > now)
+        || cal.find(g => !g.finished) || cal[0];
+    }
+
     if (!currentDeadlineISO) {
-      const upcoming = calendar.find(g => !g.finished) || calendar[0];
+      const upcoming = nextUpcoming(calendar);
       currentDeadlineGW = upcoming.gw;
       currentDeadlineISO = upcoming.deadline;
     }
@@ -1162,7 +1172,7 @@ TEMPLATE = """<!doctype html>
     // hasn't happened yet) -- not tied to whichever row the viewer has
     // clicked to browse. Dot colour reflects true past/now/future status;
     // only the row highlight ("active") follows the click.
-    const nextGw = (calendar.find(g => !g.finished) || calendar[0]).gw;
+    const nextGw = nextUpcoming(calendar).gw;
 
     el('calendarList').innerHTML = calendar.map(g => {
       const isSelected = g.gw === currentDeadlineGW;
