@@ -408,6 +408,8 @@ def send_email(subject: str, html: str) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--force", action="store_true", help="ignore the sent-log for the matched window")
+    parser.add_argument("--test", action="store_true",
+                        help="send a clearly labelled test email for the next gameweek right now; ignores timing and never writes the sent-log")
     args = parser.parse_args()
 
     event = next_deadline(datetime.now(timezone.utc))
@@ -418,6 +420,12 @@ def main() -> None:
     gw = event["gw"]
     deadline = datetime.fromisoformat(event["deadline"].replace("Z", "+00:00"))
     now = datetime.now(timezone.utc)
+
+    if args.test:
+        squad = json.loads(SQUAD_PATH.read_text(encoding="utf-8")) if SQUAD_PATH.exists() else None
+        html = build_email_html(gw, deadline, "TEST (not a real reminder)", squad)
+        send_email(f"[TEST] PLFantasyBot: GW{gw} reminder email check", html)
+        return
 
     if is_marked_done(gw):
         print(f"GW{gw} is marked done in admin_status.json -- skipping, no more reminders for this gameweek.")
