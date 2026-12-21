@@ -52,7 +52,7 @@
   {
     "gw": 11,
     "deadline": "2026-11-21T11:00:00Z",
-    "finished": false
+    "finished": true
   },
   {
     "gw": 12,
