@@ -23,7 +23,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://status-new.kayanshah.com/api/widget/badge?id=10&theme=light&r=14" />
+  <img src="https://status.kayanshah.com/api/widget/badge?id=10&theme=light&r=14" />
 </p>
 
 <p align="center">
