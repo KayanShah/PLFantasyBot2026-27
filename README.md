@@ -19,8 +19,12 @@
 </p>
 
 <h1 align="center">
-  <a href="https://plfantasybot2026-27.vercel.app">PLFantasyBot 2026/27</a>
+  <a href="https://plfantasy.kayanshah.com">PLFantasyBot 2026/27</a>
 </h1>
+
+<p align="center">
+  <img src="https://status-new.kayanshah.com/api/widget/badge?id=10&theme=light&r=14" />
+</p>
 
 <p align="center">
   A bot that builds the best possible Fantasy Premier League team using historical data, live stats, and predictive modeling.
