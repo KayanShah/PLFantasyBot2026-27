@@ -6289,3 +6289,18 @@
 {"at": "2026-12-22T02:00:30.126165+00:00", "element": 149, "name": "Colwill", "field": "status", "from": "a", "to": "s"}
 {"at": "2026-12-22T02:00:30.126165+00:00", "element": 149, "name": "Colwill", "field": "chance_of_playing_next_round", "from": null, "to": 0}
 {"at": "2026-12-22T02:00:30.126165+00:00", "element": 149, "name": "Colwill", "field": "news", "from": "", "to": "Suspended until 30 Dec"}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 26, "name": "Havertz", "field": "now_cost", "from": 74, "to": 75}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 52, "name": "Alysson", "field": "now_cost", "from": 50, "to": 51}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 166, "name": "N.Jackson", "field": "now_cost", "from": 71, "to": 70}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 60, "name": "Hill", "field": "now_cost", "from": 59, "to": 60}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 79, "name": "Evanilson", "field": "now_cost", "from": 68, "to": 67}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 95, "name": "O.Dango", "field": "now_cost", "from": 63, "to": 64}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 106, "name": "Thiago", "field": "now_cost", "from": 78, "to": 79}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 116, "name": "Dunk", "field": "now_cost", "from": 45, "to": 44}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 125, "name": "Georginio", "field": "now_cost", "from": 52, "to": 51}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 189, "name": "Shepherd", "field": "now_cost", "from": 43, "to": 42}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 334, "name": "Muharemovi\u0107", "field": "now_cost", "from": 54, "to": 55}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 384, "name": "Donnarumma", "field": "now_cost", "from": 54, "to": 53}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 43, "name": "Tielemans", "field": "now_cost", "from": 56, "to": 55}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 431, "name": "Amad", "field": "now_cost", "from": 57, "to": 56}
+{"at": "2026-12-23T02:00:21.215763+00:00", "element": 453, "name": "Barnes", "field": "now_cost", "from": 65, "to": 66}
