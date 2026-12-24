@@ -6371,3 +6371,8 @@
 {"at": "2026-12-23T21:29:28.566576+00:00", "element": 487, "name": "Dominguez", "field": "status", "from": "i", "to": "d"}
 {"at": "2026-12-23T21:29:28.566576+00:00", "element": 487, "name": "Dominguez", "field": "chance_of_playing_next_round", "from": 0, "to": 75}
 {"at": "2026-12-23T21:29:28.566576+00:00", "element": 487, "name": "Dominguez", "field": "news", "from": "Muscular injury - Expected back 30 Dec", "to": "Muscular injury - 75% chance of playing"}
+{"at": "2026-12-24T01:47:38.785763+00:00", "element": 127, "name": "Gomez", "field": "now_cost", "from": 50, "to": 51}
+{"at": "2026-12-24T01:47:38.785763+00:00", "element": 129, "name": "Ayari", "field": "now_cost", "from": 53, "to": 52}
+{"at": "2026-12-24T01:47:38.785763+00:00", "element": 178, "name": "Bidwell", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-24T01:47:38.785763+00:00", "element": 210, "name": "Wharton", "field": "now_cost", "from": 53, "to": 52}
+{"at": "2026-12-24T01:47:38.785763+00:00", "element": 508, "name": "Davies", "field": "now_cost", "from": 39, "to": 38}
