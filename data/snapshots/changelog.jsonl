@@ -6376,3 +6376,15 @@
 {"at": "2026-12-24T01:47:38.785763+00:00", "element": 178, "name": "Bidwell", "field": "now_cost", "from": 40, "to": 39}
 {"at": "2026-12-24T01:47:38.785763+00:00", "element": 210, "name": "Wharton", "field": "now_cost", "from": 53, "to": 52}
 {"at": "2026-12-24T01:47:38.785763+00:00", "element": 508, "name": "Davies", "field": "now_cost", "from": 39, "to": 38}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 262, "name": "Smith Rowe", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 262, "name": "Smith Rowe", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 262, "name": "Smith Rowe", "field": "news", "from": "Hip injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 635, "name": "Larsson", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 635, "name": "Larsson", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 635, "name": "Larsson", "field": "news", "from": "Muscular injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 305, "name": "Davis", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 305, "name": "Davis", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 305, "name": "Davis", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 318, "name": "Philogene", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 318, "name": "Philogene", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-24T16:13:43.658846+00:00", "element": 318, "name": "Philogene", "field": "news", "from": "Illness - 75% chance of playing", "to": ""}
