@@ -1,14 +1,14 @@
 {
   "season": "2026-27",
-  "through_gw": 15,
-  "manager_average_cumulative": 790,
+  "through_gw": 16,
+  "manager_average_cumulative": 858,
   "highest_gameweek_score": {
     "gw": 2,
     "score": 161
   },
   "latest_gameweek_high_score": {
-    "gw": 15,
-    "score": 145
+    "gw": 16,
+    "score": 155
   },
   "top_scorer": {
     "name": "Erling Haaland",
@@ -16,18 +16,18 @@
   },
   "most_owned": {
     "name": "Erling Haaland",
-    "percent": 78.7
+    "percent": 78.8
   },
   "most_bonus": {
     "name": "Erling Haaland",
     "points": 22
   },
   "most_captained_latest": {
-    "gw": 15,
+    "gw": 16,
     "name": "Erling Haaland"
   },
   "most_transferred_in": {
     "name": "Maxim De Cuyper",
-    "count": 6076130
+    "count": 6172817
   }
 }
