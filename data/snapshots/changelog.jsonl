@@ -6508,3 +6508,15 @@
 {"at": "2026-12-26T19:37:04.214302+00:00", "element": 551, "name": "N.Angulo", "field": "status", "from": "a", "to": "s"}
 {"at": "2026-12-26T19:37:04.214302+00:00", "element": 551, "name": "N.Angulo", "field": "chance_of_playing_next_round", "from": null, "to": 0}
 {"at": "2026-12-26T19:37:04.214302+00:00", "element": 551, "name": "N.Angulo", "field": "news", "from": "", "to": "Suspended until 2 Jan"}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 238, "name": "Grealish", "field": "status", "from": "a", "to": "n"}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 238, "name": "Grealish", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 238, "name": "Grealish", "field": "news", "from": "", "to": "Ineligible to face parent club - Expected back 1 Jan"}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 316, "name": "Emersonn", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 316, "name": "Emersonn", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 316, "name": "Emersonn", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 464, "name": "Wissa", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 464, "name": "Wissa", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 464, "name": "Wissa", "field": "news", "from": "Suspended until 30 Dec", "to": ""}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 541, "name": "Meunier", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 541, "name": "Meunier", "field": "chance_of_playing_next_round", "from": 100, "to": 25}
+{"at": "2026-12-26T23:28:28.567672+00:00", "element": 541, "name": "Meunier", "field": "news", "from": "", "to": "Muscular injury - 25% chance of playing"}
