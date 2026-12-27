@@ -6564,3 +6564,13 @@
 {"at": "2026-12-27T16:53:23.991422+00:00", "element": 486, "name": "McAtee", "field": "status", "from": "d", "to": "a"}
 {"at": "2026-12-27T16:53:23.991422+00:00", "element": 486, "name": "McAtee", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
 {"at": "2026-12-27T16:53:23.991422+00:00", "element": 486, "name": "McAtee", "field": "news", "from": "Hamstring injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 165, "name": "Jo\u00e3o Pedro", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Knee injury - 75% chance of playing"}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 204, "name": "Mitchell", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 204, "name": "Mitchell", "field": "chance_of_playing_next_round", "from": 50, "to": 100}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 204, "name": "Mitchell", "field": "news", "from": "Knee injury - 50% chance of playing", "to": ""}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 222, "name": "Strand Larsen", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 222, "name": "Strand Larsen", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 222, "name": "Strand Larsen", "field": "news", "from": "Ankle injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 415, "name": "Dorgu", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 415, "name": "Dorgu", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-27T21:18:30.995503+00:00", "element": 415, "name": "Dorgu", "field": "news", "from": "", "to": "Knock - 75% chance of playing"}
