@@ -6538,3 +6538,8 @@
 {"at": "2026-12-27T02:46:57.875528+00:00", "element": 112, "name": "Van Hecke", "field": "now_cost", "from": 52, "to": 51}
 {"at": "2026-12-27T02:46:57.875528+00:00", "element": 515, "name": "Maddison", "field": "now_cost", "from": 62, "to": 63}
 {"at": "2026-12-27T02:46:57.875528+00:00", "element": 534, "name": "Hume", "field": "now_cost", "from": 41, "to": 42}
+{"at": "2026-12-27T09:57:39.784527+00:00", "element": 416, "name": "De Ligt", "field": "chance_of_playing_next_round", "from": 75, "to": 25}
+{"at": "2026-12-27T09:57:39.784527+00:00", "element": 416, "name": "De Ligt", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Unspecified injury - 25% chance of playing"}
+{"at": "2026-12-27T09:57:39.784527+00:00", "element": 445, "name": "Thiaw", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-27T09:57:39.784527+00:00", "element": 445, "name": "Thiaw", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-27T09:57:39.784527+00:00", "element": 445, "name": "Thiaw", "field": "news", "from": "", "to": "Head injury - 75% chance of playing"}
