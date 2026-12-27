@@ -6520,3 +6520,21 @@
 {"at": "2026-12-26T23:28:28.567672+00:00", "element": 541, "name": "Meunier", "field": "status", "from": "a", "to": "d"}
 {"at": "2026-12-26T23:28:28.567672+00:00", "element": 541, "name": "Meunier", "field": "chance_of_playing_next_round", "from": 100, "to": 25}
 {"at": "2026-12-26T23:28:28.567672+00:00", "element": 541, "name": "Meunier", "field": "news", "from": "", "to": "Muscular injury - 25% chance of playing"}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 4, "name": "Gabriel", "field": "now_cost", "from": 83, "to": 84}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 53, "name": "Manzambi", "field": "now_cost", "from": 62, "to": 63}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 68, "name": "Tavernier", "field": "now_cost", "from": 68, "to": 67}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 79, "name": "Evanilson", "field": "now_cost", "from": 67, "to": 66}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 40, "name": "Rogers", "field": "now_cost", "from": 80, "to": 81}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 165, "name": "Jo\u00e3o Pedro", "field": "now_cost", "from": 75, "to": 76}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 183, "name": "Rudoni", "field": "now_cost", "from": 51, "to": 50}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 223, "name": "Mateta", "field": "now_cost", "from": 64, "to": 63}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 224, "name": "Nketiah", "field": "now_cost", "from": 53, "to": 52}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 240, "name": "Iroegbunam", "field": "now_cost", "from": 50, "to": 49}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 301, "name": "Palmer", "field": "now_cost", "from": 39, "to": 38}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 648, "name": "Bahoya", "field": "now_cost", "from": 48, "to": 47}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 379, "name": "Isak", "field": "now_cost", "from": 92, "to": 91}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 381, "name": "Koumas", "field": "now_cost", "from": 49, "to": 48}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 469, "name": "N.Williams", "field": "now_cost", "from": 48, "to": 47}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 112, "name": "Van Hecke", "field": "now_cost", "from": 52, "to": 51}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 515, "name": "Maddison", "field": "now_cost", "from": 62, "to": 63}
+{"at": "2026-12-27T02:46:57.875528+00:00", "element": 534, "name": "Hume", "field": "now_cost", "from": 41, "to": 42}
