@@ -6586,3 +6586,22 @@
 {"at": "2026-12-28T01:31:17.055539+00:00", "element": 453, "name": "Barnes", "field": "now_cost", "from": 66, "to": 67}
 {"at": "2026-12-28T01:31:17.055539+00:00", "element": 480, "name": "Gibbs-White", "field": "now_cost", "from": 80, "to": 79}
 {"at": "2026-12-28T01:31:17.055539+00:00", "element": 671, "name": "Gunter", "field": "now_cost", "from": 40, "to": 39}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 12, "name": "Saka", "field": "news", "from": "Thigh injury - Expected back 30 Dec", "to": "Thigh injury - Expected back 2 Jan"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 280, "name": "Coyle", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 280, "name": "Coyle", "field": "chance_of_playing_next_round", "from": 0, "to": 25}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 280, "name": "Coyle", "field": "news", "from": "Concussion - Expected back 29 Dec", "to": "Concussion - 25% chance of playing"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 201, "name": "Mu\u00f1oz", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 201, "name": "Mu\u00f1oz", "field": "chance_of_playing_next_round", "from": null, "to": 75}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 201, "name": "Mu\u00f1oz", "field": "news", "from": "", "to": "Knee injury - 75% chance of playing"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 474, "name": "Jair Cunha", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 474, "name": "Jair Cunha", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 474, "name": "Jair Cunha", "field": "news", "from": "", "to": "Knee injury - 75% chance of playing"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 487, "name": "Dominguez", "field": "status", "from": "d", "to": "a"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 487, "name": "Dominguez", "field": "chance_of_playing_next_round", "from": 75, "to": 100}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 487, "name": "Dominguez", "field": "news", "from": "Muscular injury - 75% chance of playing", "to": ""}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 558, "name": "Schlager", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 558, "name": "Schlager", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 558, "name": "Schlager", "field": "news", "from": "", "to": "Knee injury - 75% chance of playing"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 497, "name": "Dubravka", "field": "status", "from": "a", "to": "i"}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 497, "name": "Dubravka", "field": "chance_of_playing_next_round", "from": null, "to": 0}
+{"at": "2026-12-28T20:40:49.792537+00:00", "element": 497, "name": "Dubravka", "field": "news", "from": "", "to": "Unspecified injury - Expected back 3 Jan"}
