@@ -36,6 +36,7 @@ Written on every run, at two resolutions:
 
 import json
 import lzma
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -79,10 +80,29 @@ TRACKED_FIELDS = [
 FIXTURE_FIELDS = ["team_h_difficulty", "team_a_difficulty"]
 
 
+RETRY_WAITS = (5, 20, 60)  # seconds between attempts, so 4 tries in total
+
+
 def fetch(path: str) -> dict:
-    response = requests.get(f"{API}/{path}", headers=REQUEST_HEADERS, timeout=60)
-    response.raise_for_status()
-    return response.json()
+    # The FPL API's CDN sometimes answers a GitHub runner with a one-off 403
+    # (or a 5xx during its own updates) and then serves the next request
+    # fine. Retry those a few times before failing the run.
+    last_error: Exception | None = None
+    for wait in (0, *RETRY_WAITS):
+        if wait:
+            time.sleep(wait)
+        try:
+            response = requests.get(f"{API}/{path}", headers=REQUEST_HEADERS, timeout=60)
+            if response.status_code in (403, 429) or response.status_code >= 500:
+                last_error = requests.HTTPError(f"{response.status_code} for {path}", response=response)
+                print(f"  {path}: HTTP {response.status_code}, retrying...")
+                continue
+            response.raise_for_status()
+            return response.json()
+        except (requests.ConnectionError, requests.Timeout) as error:
+            last_error = error
+            print(f"  {path}: {error.__class__.__name__}, retrying...")
+    raise last_error
 
 
 def compact_player_state(bootstrap: dict) -> dict[int, dict]:
