@@ -6868,3 +6868,18 @@
 {"at": "2026-12-31T02:57:16.722372+00:00", "element": 612, "name": "Methalie", "field": "news", "from": "", "to": "Unspecified injury - 50% chance of playing"}
 {"at": "2026-12-31T10:31:20.499508+00:00", "element": 483, "name": "Ndoye", "field": "chance_of_playing_next_round", "from": 75, "to": 25}
 {"at": "2026-12-31T10:31:20.499508+00:00", "element": 483, "name": "Ndoye", "field": "news", "from": "Thigh injury - 75% chance of playing", "to": "Thigh injury - 25% chance of playing"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 72, "name": "Gannon-Doak", "field": "status", "from": "a", "to": "i"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 72, "name": "Gannon-Doak", "field": "chance_of_playing_next_round", "from": 100, "to": 0}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 72, "name": "Gannon-Doak", "field": "news", "from": "", "to": "Concussion - Expected back 5 Jan"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 643, "name": "Chilwell", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 643, "name": "Chilwell", "field": "chance_of_playing_next_round", "from": 50, "to": 0}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 643, "name": "Chilwell", "field": "news", "from": "Calf injury - 50% chance of playing", "to": "Calf injury - Expected back 24 Jan"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 644, "name": "Timber", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 644, "name": "Timber", "field": "chance_of_playing_next_round", "from": 0, "to": 50}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 644, "name": "Timber", "field": "news", "from": "Ankle injury - Expected back 2 Jan", "to": "Ankle injury - 50% chance of playing"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 280, "name": "Coyle", "field": "status", "from": "i", "to": "d"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 280, "name": "Coyle", "field": "chance_of_playing_next_round", "from": 0, "to": 75}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 280, "name": "Coyle", "field": "news", "from": "Concussion - Expected back 2 Jan", "to": "Concussion - 75% chance of playing"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 471, "name": "Milenkovi\u0107", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 471, "name": "Milenkovi\u0107", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-31T18:31:15.175383+00:00", "element": 471, "name": "Milenkovi\u0107", "field": "news", "from": "", "to": "Ankle injury - 75% chance of playing"}
