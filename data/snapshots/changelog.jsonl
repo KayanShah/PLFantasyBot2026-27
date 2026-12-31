@@ -6837,3 +6837,32 @@
 {"at": "2026-12-30T22:22:46.619029+00:00", "element": 551, "name": "N.Angulo", "field": "status", "from": "s", "to": "a"}
 {"at": "2026-12-30T22:22:46.619029+00:00", "element": 551, "name": "N.Angulo", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
 {"at": "2026-12-30T22:22:46.619029+00:00", "element": 551, "name": "N.Angulo", "field": "news", "from": "Suspended until 2 Jan", "to": ""}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 8, "name": "Calafiori", "field": "now_cost", "from": 55, "to": 54}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 53, "name": "Manzambi", "field": "now_cost", "from": 63, "to": 64}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 54, "name": "Gomes", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 54, "name": "Gomes", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 54, "name": "Gomes", "field": "news", "from": "Suspended until 2 Jan", "to": ""}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 68, "name": "Tavernier", "field": "now_cost", "from": 67, "to": 66}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 136, "name": "Welbeck", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 136, "name": "Welbeck", "field": "chance_of_playing_next_round", "from": 100, "to": 75}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 136, "name": "Welbeck", "field": "news", "from": "", "to": "Unspecified injury - 75% chance of playing"}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 165, "name": "Jo\u00e3o Pedro", "field": "now_cost", "from": 77, "to": 78}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 570, "name": "Palacios", "field": "now_cost", "from": 52, "to": 51}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 295, "name": "McBurnie", "field": "now_cost", "from": 55, "to": 54}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 586, "name": "Mendy", "field": "status", "from": "d", "to": "i"}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 586, "name": "Mendy", "field": "chance_of_playing_next_round", "from": 75, "to": 0}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 586, "name": "Mendy", "field": "news", "from": "Thigh injury - 75% chance of playing", "to": "Hamstring injury - Expected back 31 Jan"}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 304, "name": "O'Shea", "field": "now_cost", "from": 39, "to": 38}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 385, "name": "Trafford", "field": "now_cost", "from": 52, "to": 53}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 358, "name": "Kerkez", "field": "status", "from": "s", "to": "a"}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 358, "name": "Kerkez", "field": "chance_of_playing_next_round", "from": 0, "to": 100}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 358, "name": "Kerkez", "field": "news", "from": "Suspended until 2 Jan", "to": ""}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 627, "name": "Barcola", "field": "now_cost", "from": 80, "to": 79}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 440, "name": "Zirkzee", "field": "now_cost", "from": 53, "to": 52}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 453, "name": "Barnes", "field": "now_cost", "from": 67, "to": 68}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 512, "name": "Kudus", "field": "now_cost", "from": 64, "to": 63}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 543, "name": "Diarra", "field": "chance_of_playing_next_round", "from": 75, "to": 50}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 543, "name": "Diarra", "field": "news", "from": "Unspecified injury - 75% chance of playing", "to": "Unspecified injury - 50% chance of playing"}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 612, "name": "Methalie", "field": "status", "from": "a", "to": "d"}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 612, "name": "Methalie", "field": "chance_of_playing_next_round", "from": 100, "to": 50}
+{"at": "2026-12-31T02:57:16.722372+00:00", "element": 612, "name": "Methalie", "field": "news", "from": "", "to": "Unspecified injury - 50% chance of playing"}
