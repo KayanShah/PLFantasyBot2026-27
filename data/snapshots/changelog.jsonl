@@ -6866,3 +6866,5 @@
 {"at": "2026-12-31T02:57:16.722372+00:00", "element": 612, "name": "Methalie", "field": "status", "from": "a", "to": "d"}
 {"at": "2026-12-31T02:57:16.722372+00:00", "element": 612, "name": "Methalie", "field": "chance_of_playing_next_round", "from": 100, "to": 50}
 {"at": "2026-12-31T02:57:16.722372+00:00", "element": 612, "name": "Methalie", "field": "news", "from": "", "to": "Unspecified injury - 50% chance of playing"}
+{"at": "2026-12-31T10:31:20.499508+00:00", "element": 483, "name": "Ndoye", "field": "chance_of_playing_next_round", "from": 75, "to": 25}
+{"at": "2026-12-31T10:31:20.499508+00:00", "element": 483, "name": "Ndoye", "field": "news", "from": "Thigh injury - 75% chance of playing", "to": "Thigh injury - 25% chance of playing"}
